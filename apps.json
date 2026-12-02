@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.30",
-      "versionDate": "2026-12-02T19:25:13Z",
-      "versionDescription": "Added:\n• Freehand, highlighter, rectangular cloud and selected-markup stroke thickness, arc size and opacity controls. Documented Fieldwire geometry and style readback; existing arrows and text retained.\n• Distance, rectangular area and perimeter; fresh sheet meters_per_pixel or manual local known-length calibration (mm/cm/m/in/ft). Stored measurements retain captured scale; metric output.\n• Regression fixtures for calibration, geometry, style and supported markup roundtrips.\nLimitations: distance can publish using documented measurement style only when saved calibration matches fresh Fieldwire scale; published distances display read-only. Area/perimeter and locally overridden scales remain local. No server scale mutation. Paths move but do not resize, max 512 points per path. Native compile and live tests pending; renderer, camera and filters unchanged.\nFixed:\n• Preserve unchanged markup style values and verify JSON numeric widths without requiring a Swift Int; cover fractional stroke width, opacity and readback mismatch. Fix Codemagic markup regression assertion at line 50.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.30-b100034/AstraIOS-unsigned.ipa",
-      "size": 2553492,
-      "sha256": "cc379a1729afa8779036d8b6c20c2f64a4f9c7dd5bb07770196c15b175b2695e",
+      "version": "0.0.31",
+      "versionDate": "2026-12-02T21:09:34Z",
+      "versionDescription": "Fixed:\n• Independent text font size and box geometry, regular Helvetica-style text, character wrapping without ellipsis, full multiline editor and font presets. Box grows to accommodate wrapping; existing remote text displayed without mutating its geometry on open.\n• Precision loupe only for creating or resizing point-defined geometric shapes; no freehand, highlighter, text or whole-mark movement loupe.\nRemoved:\n• Numbered-circle tool and display of legacy local circles. Old files are decoded safely and not rewritten on open; future saves omit circles.\n• Manual known-distance calibration and local scale overrides. New measurements use Fieldwire scale only; previous measurement labels retain captured scale.\nLimitations: exact Fieldwire text typography/wrapping requires device comparison; existing local area/perimeter retained. Native compile/live tests pending. Renderer and camera unchanged.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.31-b100035/AstraIOS-unsigned.ipa",
+      "size": 2551016,
+      "sha256": "3be875fd36db64900c3b525d5289b7b5d653148efdee1cdb8dcedd51f22d24ee",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.31",
+          "buildVersion": "100035",
+          "date": "2026-12-02T21:09:34Z",
+          "localizedDescription": "Fixed:\n• Independent text font size and box geometry, regular Helvetica-style text, character wrapping without ellipsis, full multiline editor and font presets. Box grows to accommodate wrapping; existing remote text displayed without mutating its geometry on open.\n• Precision loupe only for creating or resizing point-defined geometric shapes; no freehand, highlighter, text or whole-mark movement loupe.\nRemoved:\n• Numbered-circle tool and display of legacy local circles. Old files are decoded safely and not rewritten on open; future saves omit circles.\n• Manual known-distance calibration and local scale overrides. New measurements use Fieldwire scale only; previous measurement labels retain captured scale.\nLimitations: exact Fieldwire text typography/wrapping requires device comparison; existing local area/perimeter retained. Native compile/live tests pending. Renderer and camera unchanged.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.31-b100035/AstraIOS-unsigned.ipa",
+          "size": 2551016,
+          "sha256": "3be875fd36db64900c3b525d5289b7b5d653148efdee1cdb8dcedd51f22d24ee",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.30",
           "buildVersion": "100034",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.7-b100009/AstraIOS-unsigned.ipa",
           "size": 1552308,
           "sha256": "26342c1a1b0a6c55e25762b6ab4ac1f13807c5e99788c47b122e57cd6dbdd7e2",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.6",
-          "buildVersion": "100008",
-          "date": "2026-12-01T20:08:33Z",
-          "localizedDescription": "Added:\n• Device-only iOS Keychain API key storage after successful authentication, reconnect with saved key, and explicit forget-key control.\n• Selected-revision drawing viewer: processed raster images and single-page PDFs, pan, pinch zoom, and fit reset.\n• Guarded file retrieval using revision identity, approved active project, HTTPS storage host validation, no bearer token sent to storage, and size limits.\nChanged:\n• Revision rows now open drawings; release notes record successful v0.0.5 drawing discovery.\n• Forgetting or replacing an existing credential disables project approvals; US routing, Ricoh camera, offline photos and branding unchanged.\nLimitations: access-controlled/redirected files and tiled high-resolution rendering are not yet supported. Read-only; device validation pending.\nValidation: owner confirmed persistent Keychain storage and drawing opening work.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.6-b100008/AstraIOS-unsigned.ipa",
-          "size": 1473233,
-          "sha256": "06128c2557b17118403828eb90ffab6d7f7f448d9ca0b47ab59ebf45a841aed4",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.27",
-      "versionDate": "2026-12-02T17:41:33Z",
-      "versionDescription": "Changed:\n• Replace individually rendered PDF tiles with a single background vector render of the complete visible viewport, including 28% overscan per side. Swap completed viewports atomically, reuse cached regions during nearby pans, coalesce rapid gestures, and retain a whole-view fallback when moving outside cached coverage.\n• Bounded two-image cache, 8 megapixels/4096 pixels per rendered image, latest-only request scheduling and memory-warning trimming. No changes to registered sheet coordinates, task pins, markups, room recognition, or camera uploads.\n• Precision loupe samples the completed viewport rather than synchronously rendering the PDF for every finger movement; may be softer than a dedicated vector loupe.\nAdded:\n• Offline viewport planning fixtures for overscan reuse, zoom changes, edges and pixel budget.\nLimitations: native device performance not measured; PDF registration at drawing open unchanged. Long PDF draws cannot be interrupted mid-call. Uncached pans temporarily use the processed raster until the new viewport is ready.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.27-b100030/AstraIOS-unsigned.ipa",
-      "size": 2404660,
-      "sha256": "96e243b9ba119fa8e30c63d057395158f117ce2e0b0717af87f1f4b296f3ae7e",
+      "version": "0.0.28",
+      "versionDate": "2026-12-02T18:07:34Z",
+      "versionDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
+      "size": 2406153,
+      "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.28",
+          "buildVersion": "100031",
+          "date": "2026-12-02T18:07:34Z",
+          "localizedDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
+          "size": 2406153,
+          "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.27",
           "buildVersion": "100030",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.4-b100006/AstraIOS-unsigned.ipa",
           "size": 1408705,
           "sha256": "ab612a8b10b7a0eeafd54871e914a5bc3f0749c985438328b4235f55b8da5d91",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.3",
-          "buildVersion": "100005",
-          "date": "2026-12-01T19:32:01Z",
-          "localizedDescription": "Added:\n• Searchable US Fieldwire project browser, paginated project discovery and active project selection.\n• Archived-project visibility toggle and a shared active project on Home.\nChanged:\n• US server is fixed for project discovery and connection diagnostics.\n• API key stays temporary; no Fieldwire writes or credential persistence.\n• New owner-supplied blue hard-hat app icon, also used in the sideload feed.\n• Feed descriptions and version-history regression checks updated. Ricoh capture and viewer unchanged.\nValidation: owner confirmed the project directory loaded and project selection worked.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.3-b100005/AstraIOS-unsigned.ipa",
-          "size": 1365658,
-          "sha256": "e35cf52ff2667227f09e0a3718f03ce24d77ce5c284ac3338fa81c58c1760331",
           "minOSVersion": "17.0"
         }
       ],

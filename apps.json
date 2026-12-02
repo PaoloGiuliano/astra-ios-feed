@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.33",
-      "versionDate": "2026-12-02T22:41:35Z",
-      "versionDescription": "Added:\n• Dedicated 360° camera interface; frozen last preview remains visible during capture and resumes automatically. Capture and sync timing diagnostics.\n• New task originals use protected temporary recovery storage and are removed after verified Fieldwire task linkage. Legacy recovery originals untouched.\n• Event-driven foreground sync during capture, original links prioritized over thumbnail processing; eliminate duplicate task preflight and fixed thumbnail waits.\nLimitations: camera HDR settings unchanged; actual internet reachability and concurrent transfer speed depend on device/network. Standalone captures remain recovery files; native/device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.33-b100038/AstraIOS-unsigned.ipa",
-      "size": 2624635,
-      "sha256": "7e123b18623184921f9871a8422348cfd9153c6c8c7a8872551bda8270b01fed",
+      "version": "0.0.34",
+      "versionDate": "2026-12-02T22:59:53Z",
+      "versionDescription": "Added:\n• Explicit Fast / HDR still-image controls with readback, zero timer and preservation of reported JPEG format. Show actual mode/filter/timer/resolution; unsupported firmware settings reported.\n• Faster sequential camera status polling (300 ms instead of 750 ms); no repeated shutter. Detailed camera response, status, preview stop/restart and download/store timings.\n• Bounded capture preview layout to address blank-screen reports.\nLimitations: hardware exposure/stitching still determines capture speed. Native/device validation pending; Fieldwire upload/cache unchanged.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.34-b100039/AstraIOS-unsigned.ipa",
+      "size": 2668647,
+      "sha256": "e524ed6cff9f267356b236a7a3c3c58a1b75bce6dec2f457ea633b2da31fe19e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.34",
+          "buildVersion": "100039",
+          "date": "2026-12-02T22:59:53Z",
+          "localizedDescription": "Added:\n• Explicit Fast / HDR still-image controls with readback, zero timer and preservation of reported JPEG format. Show actual mode/filter/timer/resolution; unsupported firmware settings reported.\n• Faster sequential camera status polling (300 ms instead of 750 ms); no repeated shutter. Detailed camera response, status, preview stop/restart and download/store timings.\n• Bounded capture preview layout to address blank-screen reports.\nLimitations: hardware exposure/stitching still determines capture speed. Native/device validation pending; Fieldwire upload/cache unchanged.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.34-b100039/AstraIOS-unsigned.ipa",
+          "size": 2668647,
+          "sha256": "e524ed6cff9f267356b236a7a3c3c58a1b75bce6dec2f457ea633b2da31fe19e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.33",
           "buildVersion": "100038",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.10-b100012/AstraIOS-unsigned.ipa",
           "size": 1679047,
           "sha256": "7efb5d225c494cfbe3ec8458a2f55e2ee72bf99b66f35e55e8067e22bc81cdb6",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.9",
-          "buildVersion": "100011",
-          "date": "2026-12-01T21:30:42Z",
-          "localizedDescription": "Changed:\n• Persistent unlocked projects now automatically allow editing; removed separate temporary write activation.\n• Project access management moved to Settings; locked projects are always hidden in Projects and workspace.\n• One-time saved Fieldwire email for automatic author lookup on creation/comments.\nAdded:\n• Place a new task directly on a non-rotated raster drawing using a tap and confirmed task editor.\n• Persist uncertain-write review state; acknowledge only after checking Fieldwire.\n• Coordinate/payload regression fixtures; existing Ricoh camera, logo and release history retained.\nLimitations: live task writes and coordinate placement pending validation. PDF placement, custom markup and uploads not yet enabled.\nValidation: owner confirmed task pin placement works; text comments returned HTTP 422.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.9-b100011/AstraIOS-unsigned.ipa",
-          "size": 1633393,
-          "sha256": "7462d93ba7a5ec6afddfc6296b8b1a96c12c82558bd838a3c4c5ca1169f9d71b",
           "minOSVersion": "17.0"
         }
       ],

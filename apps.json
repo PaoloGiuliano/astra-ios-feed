@@ -17,19 +17,29 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.26",
-      "versionDate": "2026-12-02T17:25:44Z",
-      "versionDescription": "Fixed:\n• Replace PDF aspect-ratio/zero-rotation rejection with content-based alignment to the exact processed image. Test distinct page-box and quarter-turn transforms, including Fieldwire's normalized scaling; require coarse, fine and regional linework similarity and reject ambiguous matches.\n• Use the matched normalized transform for vector tiles, precision loupe and local OCR; retain existing task/markup coordinate reference. Run alignment off the UI thread, with cancellation and safe diagnostic details.\nAdded:\n• Diagnostic page dimensions, intrinsic rotation, attempted transforms and similarity; regression fixtures for matching, shifted, rotated and blank images.\nLimitations: alignment is a conservative heuristic, not a surveyed registration proof. Actual PDF alignment and native rendering still need device verification. Fallback remains for unmatched pages; high-resolution tile archive format not implemented. No task or drawing API write changes.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.26-b100029/AstraIOS-unsigned.ipa",
-      "size": 2391397,
-      "sha256": "258d84beb060951894faccbfa3e09b77ad80a620e658d6d02094359e176e66f0",
+      "version": "0.0.27",
+      "versionDate": "2026-12-02T17:41:33Z",
+      "versionDescription": "Changed:\n• Replace individually rendered PDF tiles with a single background vector render of the complete visible viewport, including 28% overscan per side. Swap completed viewports atomically, reuse cached regions during nearby pans, coalesce rapid gestures, and retain a whole-view fallback when moving outside cached coverage.\n• Bounded two-image cache, 8 megapixels/4096 pixels per rendered image, latest-only request scheduling and memory-warning trimming. No changes to registered sheet coordinates, task pins, markups, room recognition, or camera uploads.\n• Precision loupe samples the completed viewport rather than synchronously rendering the PDF for every finger movement; may be softer than a dedicated vector loupe.\nAdded:\n• Offline viewport planning fixtures for overscan reuse, zoom changes, edges and pixel budget.\nLimitations: native device performance not measured; PDF registration at drawing open unchanged. Long PDF draws cannot be interrupted mid-call. Uncached pans temporarily use the processed raster until the new viewport is ready.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.27-b100030/AstraIOS-unsigned.ipa",
+      "size": 2404660,
+      "sha256": "96e243b9ba119fa8e30c63d057395158f117ce2e0b0717af87f1f4b296f3ae7e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.27",
+          "buildVersion": "100030",
+          "date": "2026-12-02T17:41:33Z",
+          "localizedDescription": "Changed:\n• Replace individually rendered PDF tiles with a single background vector render of the complete visible viewport, including 28% overscan per side. Swap completed viewports atomically, reuse cached regions during nearby pans, coalesce rapid gestures, and retain a whole-view fallback when moving outside cached coverage.\n• Bounded two-image cache, 8 megapixels/4096 pixels per rendered image, latest-only request scheduling and memory-warning trimming. No changes to registered sheet coordinates, task pins, markups, room recognition, or camera uploads.\n• Precision loupe samples the completed viewport rather than synchronously rendering the PDF for every finger movement; may be softer than a dedicated vector loupe.\nAdded:\n• Offline viewport planning fixtures for overscan reuse, zoom changes, edges and pixel budget.\nLimitations: native device performance not measured; PDF registration at drawing open unchanged. Long PDF draws cannot be interrupted mid-call. Uncached pans temporarily use the processed raster until the new viewport is ready.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.27-b100030/AstraIOS-unsigned.ipa",
+          "size": 2404660,
+          "sha256": "96e243b9ba119fa8e30c63d057395158f117ce2e0b0717af87f1f4b296f3ae7e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.26",
           "buildVersion": "100029",
           "date": "2026-12-02T17:25:44Z",
-          "localizedDescription": "Fixed:\n• Replace PDF aspect-ratio/zero-rotation rejection with content-based alignment to the exact processed image. Test distinct page-box and quarter-turn transforms, including Fieldwire's normalized scaling; require coarse, fine and regional linework similarity and reject ambiguous matches.\n• Use the matched normalized transform for vector tiles, precision loupe and local OCR; retain existing task/markup coordinate reference. Run alignment off the UI thread, with cancellation and safe diagnostic details.\nAdded:\n• Diagnostic page dimensions, intrinsic rotation, attempted transforms and similarity; regression fixtures for matching, shifted, rotated and blank images.\nLimitations: alignment is a conservative heuristic, not a surveyed registration proof. Actual PDF alignment and native rendering still need device verification. Fallback remains for unmatched pages; high-resolution tile archive format not implemented. No task or drawing API write changes.",
+          "localizedDescription": "Fixed:\n• Replace PDF aspect-ratio/zero-rotation rejection with content-based alignment to the exact processed image. Test distinct page-box and quarter-turn transforms, including Fieldwire's normalized scaling; require coarse, fine and regional linework similarity and reject ambiguous matches.\n• Use the matched normalized transform for vector tiles, precision loupe and local OCR; retain existing task/markup coordinate reference. Run alignment off the UI thread, with cancellation and safe diagnostic details.\nAdded:\n• Diagnostic page dimensions, intrinsic rotation, attempted transforms and similarity; regression fixtures for matching, shifted, rotated and blank images.\nLimitations: alignment is a conservative heuristic, not a surveyed registration proof. Actual PDF alignment and native rendering still need device verification. Fallback remains for unmatched pages; high-resolution tile archive format not implemented. No task or drawing API write changes.\nValidation: owner confirmed original PDF rendering works, but tiles arrive slowly and unevenly.",
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.26-b100029/AstraIOS-unsigned.ipa",
           "size": 2391397,
           "sha256": "258d84beb060951894faccbfa3e09b77ad80a620e658d6d02094359e176e66f0",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.3-b100005/AstraIOS-unsigned.ipa",
           "size": 1365658,
           "sha256": "e35cf52ff2667227f09e0a3718f03ce24d77ce5c284ac3338fa81c58c1760331",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.2",
-          "buildVersion": "100004",
-          "date": "2026-12-01T19:04:23Z",
-          "localizedDescription": "Added:\n• Read-only Fieldwire authentication and single-project connection test (US/CA/EU).\n• Automatic GitHub IPA releases and AltStore-compatible feed publication.\nChanged:\n• Added Fieldwire contract tests and corrected build/IPA validator checks.\n• Kept existing Ricoh capture and viewer unchanged.\nValidation: owner confirmed feed and a live project read worked.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.2-b100004/AstraIOS-unsigned.ipa",
-          "size": 193840,
-          "sha256": "419d49111879e9025edea314a59971924c4fdc2aa75a0ed6524b838b4ffd53b2",
           "minOSVersion": "17.0"
         }
       ],

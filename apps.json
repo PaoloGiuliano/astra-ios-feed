@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.32",
-      "versionDate": "2026-12-02T22:06:35Z",
-      "versionDescription": "Changed:\n• Tap outside an existing selected markup to save its verified Fieldwire edit and deselect after success. Local drafts remain locally saved; first publication still explicit. Failed saves retain the pending edit for review. Subtle dashed selection outline for all editable markups, including freehand/highlighter/text; hidden in loupe.\nAdded:\n• Task-specific capture session with visible destination and automatic queue association of each saved original. Consecutive capture and restore live preview when previously active. Recover pending downloads only to the same approved target; otherwise retain original for manual association.\n• Foreground automatic upload for explicitly authorized capture jobs when Fieldwire is reachable, one at a time, existing stable attachment/bubble IDs and thumbnail pipeline. Stage progress and per-job pause. No automatic resend of ambiguous transfer/register/link or failed mutation; old manual jobs not opted in. Lock/identity/credential changes revoke automatic consent.\n• Regression fixtures for automatic eligibility and persisted consent.\nLimitations: no background upload while app closed, selected unlocked project required, camera session must be exited, failed association leaves original for manual queue. Native compile/device/live verification pending; PDF renderer unchanged.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.32-b100036/AstraIOS-unsigned.ipa",
-      "size": 2580356,
-      "sha256": "ec68932d239a3c92d6b4bab134294a213312a4c374aa62beec68c56ad623ea68",
+      "version": "0.0.33",
+      "versionDate": "2026-12-02T22:29:53Z",
+      "versionDescription": "Added:\n• Dedicated 360° camera interface; frozen last preview remains visible during capture and resumes automatically. Capture and sync timing diagnostics.\n• New task originals use protected temporary recovery storage and are removed after verified Fieldwire task linkage. Legacy recovery originals untouched.\n• Event-driven foreground sync during capture, original links prioritized over thumbnail processing; eliminate duplicate task preflight and fixed thumbnail waits.\nLimitations: camera HDR settings unchanged; actual internet reachability and concurrent transfer speed depend on device/network. Standalone captures remain recovery files; native/device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.33-b100037/AstraIOS-unsigned.ipa",
+      "size": 2624635,
+      "sha256": "e00ad44a835e0216f993643a09feed09ddb0aefa4df0e312bc2c7b4b0adf2d4d",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.33",
+          "buildVersion": "100037",
+          "date": "2026-12-02T22:29:53Z",
+          "localizedDescription": "Added:\n• Dedicated 360° camera interface; frozen last preview remains visible during capture and resumes automatically. Capture and sync timing diagnostics.\n• New task originals use protected temporary recovery storage and are removed after verified Fieldwire task linkage. Legacy recovery originals untouched.\n• Event-driven foreground sync during capture, original links prioritized over thumbnail processing; eliminate duplicate task preflight and fixed thumbnail waits.\nLimitations: camera HDR settings unchanged; actual internet reachability and concurrent transfer speed depend on device/network. Standalone captures remain recovery files; native/device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.33-b100037/AstraIOS-unsigned.ipa",
+          "size": 2624635,
+          "sha256": "e00ad44a835e0216f993643a09feed09ddb0aefa4df0e312bc2c7b4b0adf2d4d",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.32",
           "buildVersion": "100036",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.9-b100011/AstraIOS-unsigned.ipa",
           "size": 1633393,
           "sha256": "7462d93ba7a5ec6afddfc6296b8b1a96c12c82558bd838a3c4c5ca1169f9d71b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.8",
-          "buildVersion": "100010",
-          "date": "2026-12-01T20:53:00Z",
-          "localizedDescription": "Added:\n• Separate temporary per-project write approval, with project member lookup by your own email and explicit submission confirmation.\n• Create unplaced tasks assigned to yourself, edit task title and priority, and post text comments.\n• Pre-edit fresh read, narrow write payloads, response identity checks and lock on uncertain outcomes.\nChanged:\n• Task screens refresh after confirmed changes; write approval resets on project switch, disconnect or background.\n• Automatic login, project protection, drawing viewer, Ricoh capture, icon and version history retained.\nLimitations: no task deletion, bulk edits, pin placement or media uploads. Real writes may cause notifications. Live write behavior and native build pending.\nValidation: owner reported write approval deactivated unexpectedly; write success not confirmed.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.8-b100010/AstraIOS-unsigned.ipa",
-          "size": 1621151,
-          "sha256": "8c749f23b2c194ec8b57f007df5ba6a273a9862914bce63c3f4a58ca79255cfe",
           "minOSVersion": "17.0"
         }
       ],

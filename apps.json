@@ -17,19 +17,29 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.29",
-      "versionDate": "2026-12-02T19:04:35Z",
-      "versionDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
-      "size": 2496654,
-      "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
+      "version": "0.0.30",
+      "versionDate": "2026-12-02T19:25:13Z",
+      "versionDescription": "Added:\n• Freehand, highlighter, rectangular cloud and selected-markup stroke thickness, arc size and opacity controls. Documented Fieldwire geometry and style readback; existing arrows and text retained.\n• Distance, rectangular area and perimeter; fresh sheet meters_per_pixel or manual local known-length calibration (mm/cm/m/in/ft). Stored measurements retain captured scale; metric output.\n• Regression fixtures for calibration, geometry, style and supported markup roundtrips.\nLimitations: distance can publish using documented measurement style only when saved calibration matches fresh Fieldwire scale; published distances display read-only. Area/perimeter and locally overridden scales remain local. No server scale mutation. Paths move but do not resize, max 512 points per path. Native compile and live tests pending; renderer, camera and filters unchanged.\nFixed:\n• Preserve unchanged markup style values and verify JSON numeric widths without requiring a Swift Int; cover fractional stroke width, opacity and readback mismatch. Fix Codemagic markup regression assertion at line 50.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.30-b100034/AstraIOS-unsigned.ipa",
+      "size": 2553492,
+      "sha256": "cc379a1729afa8779036d8b6c20c2f64a4f9c7dd5bb07770196c15b175b2695e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.30",
+          "buildVersion": "100034",
+          "date": "2026-12-02T19:25:13Z",
+          "localizedDescription": "Added:\n• Freehand, highlighter, rectangular cloud and selected-markup stroke thickness, arc size and opacity controls. Documented Fieldwire geometry and style readback; existing arrows and text retained.\n• Distance, rectangular area and perimeter; fresh sheet meters_per_pixel or manual local known-length calibration (mm/cm/m/in/ft). Stored measurements retain captured scale; metric output.\n• Regression fixtures for calibration, geometry, style and supported markup roundtrips.\nLimitations: distance can publish using documented measurement style only when saved calibration matches fresh Fieldwire scale; published distances display read-only. Area/perimeter and locally overridden scales remain local. No server scale mutation. Paths move but do not resize, max 512 points per path. Native compile and live tests pending; renderer, camera and filters unchanged.\nFixed:\n• Preserve unchanged markup style values and verify JSON numeric widths without requiring a Swift Int; cover fractional stroke width, opacity and readback mismatch. Fix Codemagic markup regression assertion at line 50.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.30-b100034/AstraIOS-unsigned.ipa",
+          "size": 2553492,
+          "sha256": "cc379a1729afa8779036d8b6c20c2f64a4f9c7dd5bb07770196c15b175b2695e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.29",
           "buildVersion": "100032",
           "date": "2026-12-02T19:04:35Z",
-          "localizedDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.",
+          "localizedDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.\nValidation: owner accepted drawing filters for now.",
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
           "size": 2496654,
           "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.6-b100008/AstraIOS-unsigned.ipa",
           "size": 1473233,
           "sha256": "06128c2557b17118403828eb90ffab6d7f7f448d9ca0b47ab59ebf45a841aed4",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.5",
-          "buildVersion": "100007",
-          "date": "2026-12-01T19:56:50Z",
-          "localizedDescription": "Changed:\n• Tap an enabled project to open its drawing list directly; no separate Open drawings step required.\n• Clear loading indicators, drawing/revision counts, empty states and retry controls.\n• Separate sanitized drawing and revision response-decoding error messages.\nAdded:\n• Offline regression tests for empty versus invalid drawing/revision responses.\n• Retained all default-deny project protections, US routing, Ricoh camera and custom branding.\nLimitations: owner confirmed four drawings loaded successfully; revision rendering and Fieldwire writes were not enabled.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.5-b100007/AstraIOS-unsigned.ipa",
-          "size": 1422102,
-          "sha256": "0266f15befdf6f798a95f6d436b364f3155e0b48ab4f120d657ef5d118d335e8",
           "minOSVersion": "17.0"
         }
       ],

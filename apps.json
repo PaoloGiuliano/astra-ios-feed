@@ -17,19 +17,29 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.28",
-      "versionDate": "2026-12-02T18:07:34Z",
-      "versionDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
-      "size": 2406153,
-      "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
+      "version": "0.0.29",
+      "versionDate": "2026-12-02T19:04:35Z",
+      "versionDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
+      "size": 2496654,
+      "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.29",
+          "buildVersion": "100032",
+          "date": "2026-12-02T19:04:35Z",
+          "localizedDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
+          "size": 2496654,
+          "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.28",
           "buildVersion": "100031",
           "date": "2026-12-02T18:07:34Z",
-          "localizedDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.",
+          "localizedDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.\nValidation: owner accepted uniform full-sheet rendering.",
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
           "size": 2406153,
           "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.5-b100007/AstraIOS-unsigned.ipa",
           "size": 1422102,
           "sha256": "0266f15befdf6f798a95f6d436b364f3155e0b48ab4f120d657ef5d118d335e8",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.4",
-          "buildVersion": "100006",
-          "date": "2026-12-01T19:43:38Z",
-          "localizedDescription": "Added:\n• Read-only drawing directory and individual drawing revision metadata for an enabled active US project.\n• Search, refresh, paginated drawing and sheet lists.\n• Local testing allowlist: projects disabled by default, explicit enable confirmation, enabled-only filter, and disable-all control.\n• Request-time checks reject disabled, unselected or unlisted projects; disabling the active project clears selection.\nChanged:\n• Temporary JWT reused during the connected session; API key is not persisted.\n• Retired unrestricted single-project diagnostics.\n• Ricoh capture, original storage, panorama viewer and custom icon unchanged.\nLimitations: drawing images, tasks, markups and write operations are not enabled. Owner confirmed project protection works; drawing retrieval was not demonstrated.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.4-b100006/AstraIOS-unsigned.ipa",
-          "size": 1408705,
-          "sha256": "ab612a8b10b7a0eeafd54871e914a5bc3f0749c985438328b4235f55b8da5d91",
           "minOSVersion": "17.0"
         }
       ],

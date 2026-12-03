@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.37",
-      "versionDate": "2026-12-03T17:36:51Z",
-      "versionDescription": "Added:\n• Persistent offline project, processed drawing/revision and task metadata snapshots; visited task activity and markups cached.\n• Download all listed drawing revisions and core tasks from Offline project storage; cancel or remove downloaded data without deleting pending originals.\n• Offline local task photo capture, with existing v36 upload recovery after reconnect. Live verification remains network-only.\nLimitations: 2 GiB per account, protected atomic snapshots (not SQLite yet), attachment files/vector originals not bulk cached, offline remote edits not supported. Native/device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.37-b100042/AstraIOS-unsigned.ipa",
-      "size": 2817398,
-      "sha256": "85128f9e5cd0eba0b0430c2ed20aeb753b9b6599c1eb5dcae7305c97718c624c",
+      "version": "0.0.38",
+      "versionDate": "2026-12-03T22:22:07Z",
+      "versionDescription": "Added:\n• Shared production photo synchronization engine and deterministic CI stress tests using isolated simulated transport and real queue files.\n• Codemagic integrity gate, JSON report and replay seed; publication stops on failure.\n• Reject conflicting or duplicate task links before completion.\nLimitations: simulated original upload and link state machine only; physical camera, real API and iOS termination require live tests. Native build and test execution pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.38-b100043/AstraIOS-unsigned.ipa",
+      "size": 2828792,
+      "sha256": "f504f4fa4ac71341e9579cdf8a47c2e229b01b1ea46d5e764d9b59fc171ab70e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.38",
+          "buildVersion": "100043",
+          "date": "2026-12-03T22:22:07Z",
+          "localizedDescription": "Added:\n• Shared production photo synchronization engine and deterministic CI stress tests using isolated simulated transport and real queue files.\n• Codemagic integrity gate, JSON report and replay seed; publication stops on failure.\n• Reject conflicting or duplicate task links before completion.\nLimitations: simulated original upload and link state machine only; physical camera, real API and iOS termination require live tests. Native build and test execution pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.38-b100043/AstraIOS-unsigned.ipa",
+          "size": 2828792,
+          "sha256": "f504f4fa4ac71341e9579cdf8a47c2e229b01b1ea46d5e764d9b59fc171ab70e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.37",
           "buildVersion": "100042",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.14-b100016/AstraIOS-unsigned.ipa",
           "size": 1863437,
           "sha256": "fa4dae014cd2a36055db183baadf7a05f98d089f4901122cb19815b1e72fc196",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.13",
-          "buildVersion": "100015",
-          "date": "2026-12-02T00:36:51Z",
-          "localizedDescription": "Changed:\n• Open-center precision reticle: thin contrast-inverting ticks, no center dot or solid white halo.\nAdded:\n• Experimental single-object Fieldwire batch update for existing supported markups, with drag, resize, recolor, explicit Save edit and Discard.\n• Fresh sheet read, creator identity and unchanged source feature checks, preservation of existing styling and privacy, and geometry readback before confirming success.\n• Regression fixtures for narrow update body and author restriction.\nLimitations: Fieldwire's batch item schema is undocumented; live update support not established. Only own supported shapes may be submitted, no deletes or recreation. Numbered circles, additional markup types and photo upload still outstanding.\nValidation: owner reported editing and moving markups works; loupe still magnifies selection handles and published removal unavailable.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.13-b100015/AstraIOS-unsigned.ipa",
-          "size": 1842769,
-          "sha256": "a10fc3383a247a5321a88a003432d79b0511adccb68cddfe3c3a7f951eef733b",
           "minOSVersion": "17.0"
         }
       ],

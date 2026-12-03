@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.38",
-      "versionDate": "2026-12-03T22:22:07Z",
-      "versionDescription": "Added:\n• Shared production photo synchronization engine and deterministic CI stress tests using isolated simulated transport and real queue files.\n• Codemagic integrity gate, JSON report and replay seed; publication stops on failure.\n• Reject conflicting or duplicate task links before completion.\nLimitations: simulated original upload and link state machine only; physical camera, real API and iOS termination require live tests. Native build and test execution pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.38-b100043/AstraIOS-unsigned.ipa",
-      "size": 2828792,
-      "sha256": "f504f4fa4ac71341e9579cdf8a47c2e229b01b1ea46d5e764d9b59fc171ab70e",
+      "version": "0.0.39",
+      "versionDate": "2026-12-03T22:45:56Z",
+      "versionDescription": "Added:\n• Settings → Astra Test Lab: run 100, 1,000 or 10,000 simulations on device, replay seed, cancel and share JSON. Existing CI gate preserved.\n• Live test lab in disposable test tasks: one labeled synthetic JPEG per explicit confirmation, controlled lost confirmations, durable resume, exact remote original SHA-256 before cleanup, export audit.\nLimitations: test-only live checksum verification, no bulk writes/remote deletion; camera/device termination and real Fieldwire behavior still require validation. Native build and live test pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.39-b100045/AstraIOS-unsigned.ipa",
+      "size": 2993002,
+      "sha256": "75a19de2949318a2457d1b2043e86dc0591deb0a44177403a4c45147cd0689cc",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.39",
+          "buildVersion": "100045",
+          "date": "2026-12-03T22:45:56Z",
+          "localizedDescription": "Added:\n• Settings → Astra Test Lab: run 100, 1,000 or 10,000 simulations on device, replay seed, cancel and share JSON. Existing CI gate preserved.\n• Live test lab in disposable test tasks: one labeled synthetic JPEG per explicit confirmation, controlled lost confirmations, durable resume, exact remote original SHA-256 before cleanup, export audit.\nLimitations: test-only live checksum verification, no bulk writes/remote deletion; camera/device termination and real Fieldwire behavior still require validation. Native build and live test pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.39-b100045/AstraIOS-unsigned.ipa",
+          "size": 2993002,
+          "sha256": "75a19de2949318a2457d1b2043e86dc0591deb0a44177403a4c45147cd0689cc",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.38",
           "buildVersion": "100043",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.15-b100017/AstraIOS-unsigned.ipa",
           "size": 1935935,
           "sha256": "5360b643e2bfb53711e09b2145afa42a4f94084e61fd4b612a7b2ffccfbc02f9",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.14",
-          "buildVersion": "100016",
-          "date": "2026-12-02T00:56:53Z",
-          "localizedDescription": "Changed:\n• Precision loupe excludes selection and anchor handles from its drawing sample; on-canvas handles are hollow, with no white fill.\n• Draft removal uses an explicit single-markup confirmation and retains selection if local saving fails.\nAdded:\n• Remove a selected, owned Fieldwire markup using the documented individual DELETE endpoint; accept HTTP 204 and verify absence from active sheet markups before confirming.\n• Guarded creator, project and revision checks, fresh source comparison, stale-draft cleanup and uncertain-outcome protection; request/status regression fixtures.\nLimitations: no bulk removal or other-author deletion; unsaved server edits must be saved or discarded first. Native build, live deletion and loupe retest pending.\nValidation: owner accepted the loupe/removal milestone and requested long-press selection.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.14-b100016/AstraIOS-unsigned.ipa",
-          "size": 1863437,
-          "sha256": "fa4dae014cd2a36055db183baadf7a05f98d089f4901122cb19815b1e72fc196",
           "minOSVersion": "17.0"
         }
       ],

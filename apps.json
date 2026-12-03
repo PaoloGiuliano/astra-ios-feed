@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.34",
-      "versionDate": "2026-12-02T22:59:53Z",
-      "versionDescription": "Added:\n• Explicit Fast / HDR still-image controls with readback, zero timer and preservation of reported JPEG format. Show actual mode/filter/timer/resolution; unsupported firmware settings reported.\n• Faster sequential camera status polling (300 ms instead of 750 ms); no repeated shutter. Detailed camera response, status, preview stop/restart and download/store timings.\n• Bounded capture preview layout to address blank-screen reports.\nLimitations: hardware exposure/stitching still determines capture speed. Native/device validation pending; Fieldwire upload/cache unchanged.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.34-b100039/AstraIOS-unsigned.ipa",
-      "size": 2668647,
-      "sha256": "e524ed6cff9f267356b236a7a3c3c58a1b75bce6dec2f457ea633b2da31fe19e",
+      "version": "0.0.35",
+      "versionDate": "2026-12-03T00:36:51Z",
+      "versionDescription": "Added:\n• Direct task capture and Back to drawing; foreground capture continues safely while navigating. The camera model retains the original authorized destination and recovery uses that destination only.\n• Automatic preview on opening/reopening, ready haptic (optional), compact capture/sync status, verified preferred mode with optional restoration on reconnect. Move detailed timing to camera settings and collapse legacy recovery originals.\nLimitations: one capture at a time, foreground only; camera hardware processing unchanged. Native build and device tests pending.\n• Photo linking refreshes the affected task/media rather than reloading all task pins and task lists; protect preview ownership when foregrounding.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.35-b100040/AstraIOS-unsigned.ipa",
+      "size": 2704709,
+      "sha256": "204f26a5216d46f4e726620452fe63fd4edbd2fb0fd5a874966c9bda163782d2",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.35",
+          "buildVersion": "100040",
+          "date": "2026-12-03T00:36:51Z",
+          "localizedDescription": "Added:\n• Direct task capture and Back to drawing; foreground capture continues safely while navigating. The camera model retains the original authorized destination and recovery uses that destination only.\n• Automatic preview on opening/reopening, ready haptic (optional), compact capture/sync status, verified preferred mode with optional restoration on reconnect. Move detailed timing to camera settings and collapse legacy recovery originals.\nLimitations: one capture at a time, foreground only; camera hardware processing unchanged. Native build and device tests pending.\n• Photo linking refreshes the affected task/media rather than reloading all task pins and task lists; protect preview ownership when foregrounding.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.35-b100040/AstraIOS-unsigned.ipa",
+          "size": 2704709,
+          "sha256": "204f26a5216d46f4e726620452fe63fd4edbd2fb0fd5a874966c9bda163782d2",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.34",
           "buildVersion": "100039",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.11-b100013/AstraIOS-unsigned.ipa",
           "size": 1729130,
           "sha256": "7745b4d20109e757dcde4ce78b3b42a0ed8a4545fc41e3533d7d057ac570de59",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.10",
-          "buildVersion": "100012",
-          "date": "2026-12-01T21:59:50Z",
-          "localizedDescription": "Added:\n• Regression fixtures for comment request fields and validation-error sanitization.\n• Floating adaptive drawing toolbar with back, drawing/revision, fit, tasks and placement controls.\nChanged:\n• Text comments include explicit last-editor attribution and UTC device creation/update timestamps.\n• HTTP 422 validation failures report recognized field names without exposing raw responses, credentials or comment text.\n• Full-screen drawing canvas in portrait and landscape; navigation and tab bars hidden only in viewer. Side rail in landscape, bottom toolbar in portrait.\n• Task pins load automatically on supported raster drawings and stay visible; pin markers refreshed after task changes, with smaller zoom-independent styling.\n• Task list and pin details open in sheets to retain drawing workspace.\n• Recorded successful v0.0.9 pin placement. Persistent project access, Ricoh camera and branding retained.\nLimitations: comment correction is a candidate fix; native build and device layout require verification. PDF/rotated-image pin overlays remain unsupported; layer/type filtering and markup tools are future work.\nValidation: owner reported the combined update worked great.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.10-b100012/AstraIOS-unsigned.ipa",
-          "size": 1679047,
-          "sha256": "7efb5d225c494cfbe3ec8458a2f55e2ee72bf99b66f35e55e8067e22bc81cdb6",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.35",
-      "versionDate": "2026-12-03T00:36:51Z",
-      "versionDescription": "Added:\n• Direct task capture and Back to drawing; foreground capture continues safely while navigating. The camera model retains the original authorized destination and recovery uses that destination only.\n• Automatic preview on opening/reopening, ready haptic (optional), compact capture/sync status, verified preferred mode with optional restoration on reconnect. Move detailed timing to camera settings and collapse legacy recovery originals.\nLimitations: one capture at a time, foreground only; camera hardware processing unchanged. Native build and device tests pending.\n• Photo linking refreshes the affected task/media rather than reloading all task pins and task lists; protect preview ownership when foregrounding.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.35-b100040/AstraIOS-unsigned.ipa",
-      "size": 2704709,
-      "sha256": "204f26a5216d46f4e726620452fe63fd4edbd2fb0fd5a874966c9bda163782d2",
+      "version": "0.0.36",
+      "versionDate": "2026-12-03T01:24:27Z",
+      "versionDescription": "Fixed:\n• Automatic photo recovery after weak/offline network, app restart and transient login failure; retain consent and use bounded retry backoff.\n• Remember last authorized selected project and restore on saved-key reconnect. Home sync status and explicit recovery approval for v35-paused cached originals.\n• Recover interrupted storage before registration with same verified bytes/filename; reconcile attachment and task link using original stable IDs before retry. Never purge unverified originals.\nLimitations: foreground only; first upgrade may require selecting original project once and explicitly resuming older paused jobs. Renewed storage authorization can create an unlinked object; no new attachment/bubble IDs. Native/live failure tests pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.36-b100041/AstraIOS-unsigned.ipa",
+      "size": 2727433,
+      "sha256": "88ee6267cd9871fdb581918f4870e1816498dc5099a3e3c4d4fa101a092ec751",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.36",
+          "buildVersion": "100041",
+          "date": "2026-12-03T01:24:27Z",
+          "localizedDescription": "Fixed:\n• Automatic photo recovery after weak/offline network, app restart and transient login failure; retain consent and use bounded retry backoff.\n• Remember last authorized selected project and restore on saved-key reconnect. Home sync status and explicit recovery approval for v35-paused cached originals.\n• Recover interrupted storage before registration with same verified bytes/filename; reconcile attachment and task link using original stable IDs before retry. Never purge unverified originals.\nLimitations: foreground only; first upgrade may require selecting original project once and explicitly resuming older paused jobs. Renewed storage authorization can create an unlinked object; no new attachment/bubble IDs. Native/live failure tests pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.36-b100041/AstraIOS-unsigned.ipa",
+          "size": 2727433,
+          "sha256": "88ee6267cd9871fdb581918f4870e1816498dc5099a3e3c4d4fa101a092ec751",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.35",
           "buildVersion": "100040",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.12-b100014/AstraIOS-unsigned.ipa",
           "size": 1807212,
           "sha256": "f581aec3003efb2918e5ca6613cdfbff61507b1fac001c9855a6e4b56f4fe2fd",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.11",
-          "buildVersion": "100013",
-          "date": "2026-12-01T23:23:33Z",
-          "localizedDescription": "Added:\n• Astra-only drawing markup layer: lines, rectangles, ellipses and automatically numbered circles, with four colors.\n• Compact markup menu in portrait and landscape, two-point shape placement, local-layer visibility, undo last mark and confirmed local clear.\n• Atomic revision-scoped local persistence with protected storage and geometry/numbering/isolation regression tests.\nChanged:\n• Markup and task-placement tools are mutually exclusive; existing Fieldwire pins remain visible.\n• Recorded successful v0.0.10 owner test; camera, project permissions and comment requests unchanged.\nLimitations: local markups only on supported unrotated raster drawings; no Fieldwire markup synchronization, PDF markup, freehand or selection/editing yet. Native build/device verification pending.\nValidation: owner confirmed local markups work but requested drag creation, editing and server integration.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.11-b100013/AstraIOS-unsigned.ipa",
-          "size": 1729130,
-          "sha256": "7745b4d20109e757dcde4ce78b3b42a0ed8a4545fc41e3533d7d057ac570de59",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.46",
-      "versionDate": "2026-12-04T02:10:15Z",
-      "versionDescription": "Added:\n• iPhone camera for regular task photos: continuous shutter, flash, captured count, thumbnail strip, review/remove, and single Submit button.\n• Drafts survive closing the camera or app, never upload until submitted, and sync automatically after reconnection.\n• Standard Fieldwire photo type and regular-photo previews, alongside existing Ricoh 360° capture.\n• Mixed-format stress tests and draft authorization checks.\nLimitations: existing queue capacity and device storage apply; submission can partially promote if disk writes fail, remaining drafts can be submitted again. Native build, device camera and real regular-photo API checks pending.\nHotfix: item-bound camera presentation avoids an empty full-screen cover; visible startup/access errors, timeout and restart control.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.46-b100053/AstraIOS-unsigned.ipa",
-      "size": 3497557,
-      "sha256": "ef7487a3516928b0b03107dc782a8d1434f3ac0f90ec27f1a6e690f675dbda55",
+      "version": "0.0.47",
+      "versionDate": "2026-12-04T02:38:29Z",
+      "versionDescription": "Improved:\n• Shutter centred for one-handed capture; Submit remains separate on the right.\n• Device-aware rear multi-lens zoom presets (0.5×, 1×, 2×, telephoto where available), continuous pinch and fine zoom slider.\n• Start at normal 1×; actual capture-device zoom, not preview-only scaling.\nNative build and physical lens switching tests pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.47-b100054/AstraIOS-unsigned.ipa",
+      "size": 3529129,
+      "sha256": "e2411d6f2d47de3e5f1a576d89b8e4b201891d69fe7f72f231985b2fb381db6b",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.47",
+          "buildVersion": "100054",
+          "date": "2026-12-04T02:38:29Z",
+          "localizedDescription": "Improved:\n• Shutter centred for one-handed capture; Submit remains separate on the right.\n• Device-aware rear multi-lens zoom presets (0.5×, 1×, 2×, telephoto where available), continuous pinch and fine zoom slider.\n• Start at normal 1×; actual capture-device zoom, not preview-only scaling.\nNative build and physical lens switching tests pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.47-b100054/AstraIOS-unsigned.ipa",
+          "size": 3529129,
+          "sha256": "e2411d6f2d47de3e5f1a576d89b8e4b201891d69fe7f72f231985b2fb381db6b",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.46",
           "buildVersion": "100053",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.22-b100024/AstraIOS-unsigned.ipa",
           "size": 2186225,
           "sha256": "d0477c37525e7c140725b4c062127b6251a02ab1bdd4032030a2a9da73d3f783",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.21",
-          "buildVersion": "100023",
-          "date": "2026-12-02T13:02:08Z",
-          "localizedDescription": "Fixed:\n• Automatically finish thumbnail processing during confirmed task photo upload: fresh scoped ownership and bubble checks, short processing grace period, one journaled crop=true request if thumbnail missing, and server readback. No routine manual generation step.\n• SC2 live-preview reader extracts complete JPEG frames by marker/segment structure, tolerating inconsistent boundaries, lengths and non-ASCII multipart framing. Handles embedded JPEG metadata, stuffed bytes and restart markers; bounded frame/gap sizes and existing reconnect logic.\nAdded:\n• Persistent thumbnail state and regression fixtures for JPEG framing variants and upload-stage persistence.\nLimitations: older completed uploads retain optional repair action; interrupted or rejected processing may require resume or read-only verification. Thumbnail URL is not proof of native tile rendering. Live SC2 response and iOS behavior still require device testing.\nValidation: owner reported preview still fails (NSURLErrorDomain -1).",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.21-b100023/AstraIOS-unsigned.ipa",
-          "size": 2169567,
-          "sha256": "fc953b2c67d2678abb78f819811131ce163b2730127ec7367c72b10a184078ae",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.41",
-      "versionDate": "2026-12-04T00:15:36Z",
-      "versionDescription": "Added:\n• Offline task attribute edits and comments with immediate local previews and durable recovery.\n• Live comparison of touched fields before applying an edit; pause conflicting changes, review, retry or stop locally.\n• Stable comment IDs and readback reconciliation; comments on new offline tasks wait for confirmed creation.\nLimitations: one pending attribute edit per task; edits to unconfirmed new tasks and offline pin moves not included. Native build and live validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.41-b100047/AstraIOS-unsigned.ipa",
-      "size": 3139490,
-      "sha256": "b4f44e239088926dbffcbc2e729d1d5001f344b5b21b6eb0bb2fcd341dbb263b",
+      "version": "0.0.42",
+      "versionDate": "2026-12-04T00:31:22Z",
+      "versionDescription": "Added:\n• Offline pin moves with local preview, coordinate conflict checks and readback.\n• Offline shared markup publish, edit and removal for cached sheets; stable IDs, ownership and original-record checks, pending review and retry.\nLimitations: one pending edit per task/markup, original cached markup page required, foreground synchronization, existing API has no atomic compare-and-set. Native and live validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.42-b100048/AstraIOS-unsigned.ipa",
+      "size": 3178340,
+      "sha256": "b7cf2b67aca0b5b8c4c5b55cc1c1c532eb482f933f18d076eb089807359c348a",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.42",
+          "buildVersion": "100048",
+          "date": "2026-12-04T00:31:22Z",
+          "localizedDescription": "Added:\n• Offline pin moves with local preview, coordinate conflict checks and readback.\n• Offline shared markup publish, edit and removal for cached sheets; stable IDs, ownership and original-record checks, pending review and retry.\nLimitations: one pending edit per task/markup, original cached markup page required, foreground synchronization, existing API has no atomic compare-and-set. Native and live validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.42-b100048/AstraIOS-unsigned.ipa",
+          "size": 3178340,
+          "sha256": "b7cf2b67aca0b5b8c4c5b55cc1c1c532eb482f933f18d076eb089807359c348a",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.41",
           "buildVersion": "100047",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.18-b100020/AstraIOS-unsigned.ipa",
           "size": 2111905,
           "sha256": "439b166c8a076f2b69ad012f1b55a889eb39f319eb4269914493e2cff4a0f496",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.17",
-          "buildVersion": "100019",
-          "date": "2026-12-02T11:24:03Z",
-          "localizedDescription": "Added:\n• Task-centric detail workspace: fresh task read, status color/name, category, available attributes, separate media and activity sections.\n• Open attachments linked to task bubbles; interactive existing 360° photo viewing through the proven panorama viewer, zoomable standard photos and PDF previews.\n• Project/task/bubble/attachment scope validation, original panorama URL selection, credential-free bounded downloads and synthetic attachment isolation fixtures.\nChanged:\n• Every drawing pin remains a task pin; photos are content within tasks, not independent pins. Read-only on-demand previews; no camera changes or uploads.\nLimitations: assignee displayed as user ID until member directory integration, unsupported media (including video) metadata only, 60 MiB download cap, panorama requires full 2:1 image. Native compilation/live attachment tests pending; task capture/upload queue next.\nValidation: owner reported task workspace/media works.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.17-b100019/AstraIOS-unsigned.ipa",
-          "size": 2014646,
-          "sha256": "ad1034e983971ade9f7cf711f29f309d30bfd96fd2d99e895418c73101defc0c",
           "minOSVersion": "17.0"
         }
       ],

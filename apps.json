@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.47",
-      "versionDate": "2026-12-04T02:38:29Z",
-      "versionDescription": "Improved:\n• Shutter centred for one-handed capture; Submit remains separate on the right.\n• Device-aware rear multi-lens zoom presets (0.5×, 1×, 2×, telephoto where available), continuous pinch and fine zoom slider.\n• Start at normal 1×; actual capture-device zoom, not preview-only scaling.\nNative build and physical lens switching tests pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.47-b100054/AstraIOS-unsigned.ipa",
-      "size": 3529129,
-      "sha256": "e2411d6f2d47de3e5f1a576d89b8e4b201891d69fe7f72f231985b2fb381db6b",
+      "version": "0.0.48",
+      "versionDate": "2026-12-04T03:06:52Z",
+      "versionDescription": "Added:\n• Tap-to-focus and exposure with a yellow focus indicator.\n• Three-state lighting control: flash off → flash on → continuous flashlight → off. Torch remains on between captures; shuts off when camera stops or closes.\n• Preserve zoom, centered shutter and batch submission. Native/device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.48-b100055/AstraIOS-unsigned.ipa",
+      "size": 3543578,
+      "sha256": "9af263ab6b93900572496aab43655958aaaa5d707271f53ce4ae2ed70d6e1abb",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.48",
+          "buildVersion": "100055",
+          "date": "2026-12-04T03:06:52Z",
+          "localizedDescription": "Added:\n• Tap-to-focus and exposure with a yellow focus indicator.\n• Three-state lighting control: flash off → flash on → continuous flashlight → off. Torch remains on between captures; shuts off when camera stops or closes.\n• Preserve zoom, centered shutter and batch submission. Native/device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.48-b100055/AstraIOS-unsigned.ipa",
+          "size": 3543578,
+          "sha256": "9af263ab6b93900572496aab43655958aaaa5d707271f53ce4ae2ed70d6e1abb",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.47",
           "buildVersion": "100054",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.23-b100025/AstraIOS-unsigned.ipa",
           "size": 2290525,
           "sha256": "558f10272b83136e8c64f3a29378f9de25d7fddc75c2d0b2338caec66a7b4cb1",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.22",
-          "buildVersion": "100024",
-          "date": "2026-12-02T14:36:43Z",
-          "localizedDescription": "Changed:\n• Replace URLSession live-preview transport with a dedicated Network.framework TCP socket restricted to camera Wi-Fi and the fixed local THETA endpoint.\n• Parse HTTP status/headers and chunked transfer framing directly; extract JPEGs across arbitrary packet/chunk boundaries, tolerate unchunked multipart/raw JPEG when advertised as chunked at stream start.\n• Bounded newest-frame buffer, connection/receive timeout, immediate socket cancellation and specific stage/byte/frame diagnostics. Existing camera commands, capture, original downloads, and thumbnail uploads unchanged.\nAdded:\n• Synthetic HTTP chunk/marker, raw stream and redirect-rejection fixtures.\nLimitations: actual SC2 firmware 01.82 response still unavailable; native build and live transport test pending.\nValidation: owner confirmed live preview works great.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.22-b100024/AstraIOS-unsigned.ipa",
-          "size": 2186225,
-          "sha256": "d0477c37525e7c140725b4c062127b6251a02ab1bdd4032030a2a9da73d3f783",
           "minOSVersion": "17.0"
         }
       ],

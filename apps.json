@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.44",
-      "versionDate": "2026-12-04T01:31:22Z",
-      "versionDescription": "Added:\n• Cached drawings/revisions/tasks/activity/pins/markups appear before server refresh; retained content while refreshing.\n• 30-second UI-only reuse of project attribute directories; manual refresh bypasses it.\n• Fewer redundant synchronization status updates. Existing write and photo verification logic preserved.\nLimitations: still uses full authoritative server lists; no unverified incremental API cursor semantics. Native build and real-world timing pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.44-b100051/AstraIOS-unsigned.ipa",
-      "size": 3238240,
-      "sha256": "854cdd5b07fb500ad40922c9dc6e4485220041dbc4e61522b693cb414992e9a4",
+      "version": "0.0.46",
+      "versionDate": "2026-12-04T02:02:27Z",
+      "versionDescription": "Added:\n• iPhone camera for regular task photos: continuous shutter, flash, captured count, thumbnail strip, review/remove, and single Submit button.\n• Drafts survive closing the camera or app, never upload until submitted, and sync automatically after reconnection.\n• Standard Fieldwire photo type and regular-photo previews, alongside existing Ricoh 360° capture.\n• Mixed-format stress tests and draft authorization checks.\nLimitations: existing queue capacity and device storage apply; submission can partially promote if disk writes fail, remaining drafts can be submitted again. Native build, device camera and real regular-photo API checks pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.46-b100052/AstraIOS-unsigned.ipa",
+      "size": 3476499,
+      "sha256": "54237d22ff3366219ee23eedc858040d95d330e718c270892ea36b99c98c0720",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.46",
+          "buildVersion": "100052",
+          "date": "2026-12-04T02:02:27Z",
+          "localizedDescription": "Added:\n• iPhone camera for regular task photos: continuous shutter, flash, captured count, thumbnail strip, review/remove, and single Submit button.\n• Drafts survive closing the camera or app, never upload until submitted, and sync automatically after reconnection.\n• Standard Fieldwire photo type and regular-photo previews, alongside existing Ricoh 360° capture.\n• Mixed-format stress tests and draft authorization checks.\nLimitations: existing queue capacity and device storage apply; submission can partially promote if disk writes fail, remaining drafts can be submitted again. Native build, device camera and real regular-photo API checks pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.46-b100052/AstraIOS-unsigned.ipa",
+          "size": 3476499,
+          "sha256": "54237d22ff3366219ee23eedc858040d95d330e718c270892ea36b99c98c0720",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.44",
           "buildVersion": "100051",
@@ -264,21 +274,15 @@
           "size": 2169567,
           "sha256": "fc953b2c67d2678abb78f819811131ce163b2730127ec7367c72b10a184078ae",
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.20",
-          "buildVersion": "100022",
-          "date": "2026-12-02T12:24:20Z",
-          "localizedDescription": "Fixed:\n• Request Fieldwire thumbnail generation (crop=true) on 360° attachment and bubble creation. Preserve original and stable IDs.\n• SC2 preview parser handles response boundary, extra blank lines, optional part MIME header and bounded lengths; reconnect on burst termination and transient errors, retain viewing angle, report specific response errors.\nAdded:\n• Completed task photo queue entries can check 360° types and thumbnail URL presence, and explicitly request missing thumbnail processing on their existing owned attachment without duplication.\n• Regression fixtures for thumbnail payload and SC2 multipart variants.\nLimitations: actual failed camera stream not captured; live preview, thumbnail generation and native Fieldwire 360° tile still require device verification. Thumbnail URL presence does not guarantee successful rendering. No existing photos automatically changed.\nValidation: owner confirmed thumbnail generation works; preview failed with multipart header encoding.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.20-b100022/AstraIOS-unsigned.ipa",
-          "size": 2156913,
-          "sha256": "cbd884b8fad45587f3b72b55a73b8528922b5e7c1e3fbc61931288e3232ba975",
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": [
+          {
+            "name": "Camera",
+            "usageDescription": "Astra uses the iPhone camera to take regular photographs for your Fieldwire tasks."
+          },
           {
             "name": "LocalNetwork",
             "usageDescription": "Astra connects directly to your Ricoh THETA camera to capture and download 360-degree photographs."

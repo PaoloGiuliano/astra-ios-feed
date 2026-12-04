@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.48",
-      "versionDate": "2026-12-04T03:06:52Z",
-      "versionDescription": "Added:\n• Tap-to-focus and exposure with a yellow focus indicator.\n• Three-state lighting control: flash off → flash on → continuous flashlight → off. Torch remains on between captures; shuts off when camera stops or closes.\n• Preserve zoom, centered shutter and batch submission. Native/device testing pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.48-b100055/AstraIOS-unsigned.ipa",
-      "size": 3543578,
-      "sha256": "9af263ab6b93900572496aab43655958aaaa5d707271f53ce4ae2ed70d6e1abb",
+      "version": "0.0.49",
+      "versionDate": "2026-12-04T16:24:05Z",
+      "versionDescription": "Fixed:\n• More responsive tap-to-focus: immediate yellow focus box with a brief inward animation, visible hold and fade; repeated taps update the position and restart the hold.\n• Tap and pinch handled on the same native camera preview to avoid gesture conflicts.\n• Flashlight behavior unchanged.\nNative build and on-device gesture validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.49-b100056/AstraIOS-unsigned.ipa",
+      "size": 3540047,
+      "sha256": "e9e55cf3c33b7936638a90bfa1fe80e5b802c4a34e85b635f99178632a676d84",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.49",
+          "buildVersion": "100056",
+          "date": "2026-12-04T16:24:05Z",
+          "localizedDescription": "Fixed:\n• More responsive tap-to-focus: immediate yellow focus box with a brief inward animation, visible hold and fade; repeated taps update the position and restart the hold.\n• Tap and pinch handled on the same native camera preview to avoid gesture conflicts.\n• Flashlight behavior unchanged.\nNative build and on-device gesture validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.49-b100056/AstraIOS-unsigned.ipa",
+          "size": 3540047,
+          "sha256": "e9e55cf3c33b7936638a90bfa1fe80e5b802c4a34e85b635f99178632a676d84",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.48",
           "buildVersion": "100055",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.24-b100027/AstraIOS-unsigned.ipa",
           "size": 2349835,
           "sha256": "06859ad7892fcfefdd058237aa855253f7caa3bb90727c35200f57fe341a2992",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.23",
-          "buildVersion": "100025",
-          "date": "2026-12-02T16:10:35Z",
-          "localizedDescription": "Added:\n• Edit existing task title, status, priority, category, assignee and due date using actual project directories; resolve member names on task details.\n• New task editor supports those attributes, with per-project remembered placement defaults and existing repeated status placement workflow.\n• Move an existing task pin on its current drawing via explicit task action, tap destination and confirmation; task ID and media remain unchanged.\n• Changed-field-only PATCH, fresh scoped validation of status/category/member, preflight comparison and independent server readback; regression fixtures.\nLimitations: task description is not a documented task field; use comments. No custom attributes, cross-floorplan moves or task filtering yet. Native compilation and live API/device testing pending. Camera and upload implementation unchanged.\nValidation: owner reported HTTP 422 during same-drawing pin relocation.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.23-b100025/AstraIOS-unsigned.ipa",
-          "size": 2290525,
-          "sha256": "558f10272b83136e8c64f3a29378f9de25d7fddc75c2d0b2338caec66a7b4cb1",
           "minOSVersion": "17.0"
         }
       ],

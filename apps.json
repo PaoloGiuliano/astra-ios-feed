@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.40",
-      "versionDate": "2026-12-03T23:18:51Z",
-      "versionDescription": "Added:\n• Local-first task creation from project list or cached drawing pin, including initial status, priority, assignee, category and due date.\n• Open saved tasks immediately and capture 360° photos; durable fixed-ID task creation sync precedes dependent photos.\n• Pending and paused indicators, explicit resume with same ID, separate recovery journal survives offline cache removal.\nLimitations: existing task edits/comments/pin moves remain online-only; native build and live verification pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.40-b100046/AstraIOS-unsigned.ipa",
-      "size": 3074193,
-      "sha256": "dfe41ac81661896e4428423fc67d6fcc482a05de6aaffa67f314eae41fa232fe",
+      "version": "0.0.41",
+      "versionDate": "2026-12-04T00:15:36Z",
+      "versionDescription": "Added:\n• Offline task attribute edits and comments with immediate local previews and durable recovery.\n• Live comparison of touched fields before applying an edit; pause conflicting changes, review, retry or stop locally.\n• Stable comment IDs and readback reconciliation; comments on new offline tasks wait for confirmed creation.\nLimitations: one pending attribute edit per task; edits to unconfirmed new tasks and offline pin moves not included. Native build and live validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.41-b100047/AstraIOS-unsigned.ipa",
+      "size": 3139490,
+      "sha256": "b4f44e239088926dbffcbc2e729d1d5001f344b5b21b6eb0bb2fcd341dbb263b",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.41",
+          "buildVersion": "100047",
+          "date": "2026-12-04T00:15:36Z",
+          "localizedDescription": "Added:\n• Offline task attribute edits and comments with immediate local previews and durable recovery.\n• Live comparison of touched fields before applying an edit; pause conflicting changes, review, retry or stop locally.\n• Stable comment IDs and readback reconciliation; comments on new offline tasks wait for confirmed creation.\nLimitations: one pending attribute edit per task; edits to unconfirmed new tasks and offline pin moves not included. Native build and live validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.41-b100047/AstraIOS-unsigned.ipa",
+          "size": 3139490,
+          "sha256": "b4f44e239088926dbffcbc2e729d1d5001f344b5b21b6eb0bb2fcd341dbb263b",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.40",
           "buildVersion": "100046",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.17-b100019/AstraIOS-unsigned.ipa",
           "size": 2014646,
           "sha256": "ad1034e983971ade9f7cf711f29f309d30bfd96fd2d99e895418c73101defc0c",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.16",
-          "buildVersion": "100018",
-          "date": "2026-12-02T01:44:00Z",
-          "localizedDescription": "Changed:\n• One-finger drawing navigation stays available while a markup is selected. Drag visible markup geometry to move it, selected handles to resize, or empty drawing space to pan without losing selection.\n• Hollow rectangle and ellipse interiors remain navigable; zoom-aware geometry hit testing and shared gesture routing prevent accidental markup movement. The precision loupe appears only for editing drags.\n• Explicit shape creation mode retains drag-to-create behavior; pinch zoom and long-press selection retained.\nAdded:\n• Regression fixtures for outline, interior, line and handle hit testing.\nLimitations: native build and gesture behavior on device require verification. No Fieldwire payload or project permission changes.\nValidation: owner accepted gesture behavior for now.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.16-b100018/AstraIOS-unsigned.ipa",
-          "size": 1940316,
-          "sha256": "577a9a0a5cd30d38dde24f0d77dffa700ffcc150158c4de31e83e11e269d1cf1",
           "minOSVersion": "17.0"
         }
       ],

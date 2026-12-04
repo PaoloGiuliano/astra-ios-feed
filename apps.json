@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.43",
-      "versionDate": "2026-12-04T01:14:38Z",
-      "versionDescription": "Fixed:\n• High-resolution drawing zoom offline: original PDFs are cached after successful alignment, then rendered locally without internet.\n• Offline storage → Include high-resolution PDFs when downloading a project. Shows high-resolution and raster-only counts.\n• Reuse previously cached originals online to avoid repeat downloads.\nLimitations: some drawings have no accessible/aligned PDF; raster fallback remains. Existing v42 caches require opening drawings online or downloading again. Native build/device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.43-b100050/AstraIOS-unsigned.ipa",
-      "size": 3199870,
-      "sha256": "c6ff762cd6581bcec2dc3e8759369bbe75dce496817f55db1e82d203c0c701fc",
+      "version": "0.0.44",
+      "versionDate": "2026-12-04T01:31:22Z",
+      "versionDescription": "Added:\n• Cached drawings/revisions/tasks/activity/pins/markups appear before server refresh; retained content while refreshing.\n• 30-second UI-only reuse of project attribute directories; manual refresh bypasses it.\n• Fewer redundant synchronization status updates. Existing write and photo verification logic preserved.\nLimitations: still uses full authoritative server lists; no unverified incremental API cursor semantics. Native build and real-world timing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.44-b100051/AstraIOS-unsigned.ipa",
+      "size": 3238240,
+      "sha256": "854cdd5b07fb500ad40922c9dc6e4485220041dbc4e61522b693cb414992e9a4",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.44",
+          "buildVersion": "100051",
+          "date": "2026-12-04T01:31:22Z",
+          "localizedDescription": "Added:\n• Cached drawings/revisions/tasks/activity/pins/markups appear before server refresh; retained content while refreshing.\n• 30-second UI-only reuse of project attribute directories; manual refresh bypasses it.\n• Fewer redundant synchronization status updates. Existing write and photo verification logic preserved.\nLimitations: still uses full authoritative server lists; no unverified incremental API cursor semantics. Native build and real-world timing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.44-b100051/AstraIOS-unsigned.ipa",
+          "size": 3238240,
+          "sha256": "854cdd5b07fb500ad40922c9dc6e4485220041dbc4e61522b693cb414992e9a4",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.43",
           "buildVersion": "100050",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.20-b100022/AstraIOS-unsigned.ipa",
           "size": 2156913,
           "sha256": "cbd884b8fad45587f3b72b55a73b8528922b5e7c1e3fbc61931288e3232ba975",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.19",
-          "buildVersion": "100021",
-          "date": "2026-12-02T12:14:29Z",
-          "localizedDescription": "Fixed:\n• S3 upload authorization now accepts Fieldwire's filename placeholder with a server-provided prefix, retains ordered signed form fields, uses the sample clients' trailing slash and verifies the resulting key. Specific non-secret format diagnostics replace the generic rejection.\nAdded:\n• Interactive live 360° preview using the SC2 camera.getLivePreview Motion JPEG stream. Drag/pinch while frames update without resetting viewpoint; preview stops before capture, disconnect, or leaving the screen.\n• Regression fixtures for prefixed S3 keys, parameter order and multipart JPEG framing.\nLimitations: actual token response not available for inspection; exact cause of reported rejection unconfirmed. Native compilation, real upload and live preview testing pending. Original photo/shutter pipeline retained.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.19-b100021/AstraIOS-unsigned.ipa",
-          "size": 2138227,
-          "sha256": "b18ff01e8ba418eb9ddb0b8233a4c2a9d281ea8db6af683d924551a2a0c77b85",
           "minOSVersion": "17.0"
         }
       ],

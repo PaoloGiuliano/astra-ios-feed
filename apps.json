@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.42",
-      "versionDate": "2026-12-04T00:31:22Z",
-      "versionDescription": "Added:\n• Offline pin moves with local preview, coordinate conflict checks and readback.\n• Offline shared markup publish, edit and removal for cached sheets; stable IDs, ownership and original-record checks, pending review and retry.\nLimitations: one pending edit per task/markup, original cached markup page required, foreground synchronization, existing API has no atomic compare-and-set. Native and live validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.42-b100048/AstraIOS-unsigned.ipa",
-      "size": 3178340,
-      "sha256": "b7cf2b67aca0b5b8c4c5b55cc1c1c532eb482f933f18d076eb089807359c348a",
+      "version": "0.0.43",
+      "versionDate": "2026-12-04T01:09:08Z",
+      "versionDescription": "Fixed:\n• High-resolution drawing zoom offline: original PDFs are cached after successful alignment, then rendered locally without internet.\n• Offline storage → Include high-resolution PDFs when downloading a project. Shows high-resolution and raster-only counts.\n• Reuse previously cached originals online to avoid repeat downloads.\nLimitations: some drawings have no accessible/aligned PDF; raster fallback remains. Existing v42 caches require opening drawings online or downloading again. Native build/device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.43-b100049/AstraIOS-unsigned.ipa",
+      "size": 3199871,
+      "sha256": "2c73007e1b921acfd51480c47bd245abe258e89802dba6e205162bebdeb1be86",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.43",
+          "buildVersion": "100049",
+          "date": "2026-12-04T01:09:08Z",
+          "localizedDescription": "Fixed:\n• High-resolution drawing zoom offline: original PDFs are cached after successful alignment, then rendered locally without internet.\n• Offline storage → Include high-resolution PDFs when downloading a project. Shows high-resolution and raster-only counts.\n• Reuse previously cached originals online to avoid repeat downloads.\nLimitations: some drawings have no accessible/aligned PDF; raster fallback remains. Existing v42 caches require opening drawings online or downloading again. Native build/device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.43-b100049/AstraIOS-unsigned.ipa",
+          "size": 3199871,
+          "sha256": "2c73007e1b921acfd51480c47bd245abe258e89802dba6e205162bebdeb1be86",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.42",
           "buildVersion": "100048",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.19-b100021/AstraIOS-unsigned.ipa",
           "size": 2138227,
           "sha256": "b18ff01e8ba418eb9ddb0b8233a4c2a9d281ea8db6af683d924551a2a0c77b85",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.18",
-          "buildVersion": "100020",
-          "date": "2026-12-02T11:49:26Z",
-          "localizedDescription": "Added:\n• Task-scoped Ricoh capture using existing camera controller, explicit original selection and persistent per-task queue.\n• Documented S3 original upload, photo_sphere attachment registration and kind-13 task link with stable IDs, SHA-256 verification and server readback.\n• Explicit resume and verification of interrupted registration/linking; uncertain transfer requires review rather than blind retry. Original retained.\nChanged:\n• Task media workflow, privacy text and contract fixtures. No independent photo pins.\nLimitations: original selection is explicit after capture; manual reconnect/upload, 50 MiB limit, no background sync or automatic resend of uncertain operations. Native compilation and live uploads pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.18-b100020/AstraIOS-unsigned.ipa",
-          "size": 2111905,
-          "sha256": "439b166c8a076f2b69ad012f1b55a889eb39f319eb4269914493e2cff4a0f496",
           "minOSVersion": "17.0"
         }
       ],

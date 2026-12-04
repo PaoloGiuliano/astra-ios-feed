@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.49",
-      "versionDate": "2026-12-04T16:24:05Z",
-      "versionDescription": "Fixed:\n• More responsive tap-to-focus: immediate yellow focus box with a brief inward animation, visible hold and fade; repeated taps update the position and restart the hold.\n• Tap and pinch handled on the same native camera preview to avoid gesture conflicts.\n• Flashlight behavior unchanged.\nNative build and on-device gesture validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.49-b100056/AstraIOS-unsigned.ipa",
-      "size": 3540047,
-      "sha256": "e9e55cf3c33b7936638a90bfa1fe80e5b802c4a34e85b635f99178632a676d84",
+      "version": "0.0.50",
+      "versionDate": "2026-12-04T19:58:57Z",
+      "versionDescription": "Added:\n• Flash/torch toggle moved to bottom left beside centered shutter; behavior unchanged.\n• Quick drawing switcher: tap drawing title, search project drawings, choose exact revision, switch in place without stacking drawing viewers.\n• Cache-first drawing/revision lists and downloaded revision indicators; offline undownloaded revisions disabled.\n• Protect unfinished markup/pin interactions and scope; existing renderer and sync unchanged.\nNative build/device tests pending. Remembered zoom and position are not yet included.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.50-b100057/AstraIOS-unsigned.ipa",
+      "size": 3639427,
+      "sha256": "7133a16ef298b5fabb0521350d003c94d9b85bb4b3499bce537a8b3839380f4b",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.50",
+          "buildVersion": "100057",
+          "date": "2026-12-04T19:58:57Z",
+          "localizedDescription": "Added:\n• Flash/torch toggle moved to bottom left beside centered shutter; behavior unchanged.\n• Quick drawing switcher: tap drawing title, search project drawings, choose exact revision, switch in place without stacking drawing viewers.\n• Cache-first drawing/revision lists and downloaded revision indicators; offline undownloaded revisions disabled.\n• Protect unfinished markup/pin interactions and scope; existing renderer and sync unchanged.\nNative build/device tests pending. Remembered zoom and position are not yet included.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.50-b100057/AstraIOS-unsigned.ipa",
+          "size": 3639427,
+          "sha256": "7133a16ef298b5fabb0521350d003c94d9b85bb4b3499bce537a8b3839380f4b",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.49",
           "buildVersion": "100056",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.25-b100028/AstraIOS-unsigned.ipa",
           "size": 2377355,
           "sha256": "0a0b52006a657c12eec9b9b9ba7ff810be0d8caf00849694d00f0ed0872e5a5b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.24",
-          "buildVersion": "100027",
-          "date": "2026-12-02T17:08:46Z",
-          "localizedDescription": "Fixed:\n• Same-drawing task pin relocation sends only X/Y coordinates plus documented last-editor ID and device update timestamp. Resolve the configured author against the current project; do not rewrite the existing floorplan or placement flag.\n• Task attribute edits also include editor metadata, with fresh preflight comparison and independent readback.\n• Recognize field-keyed and nested validation errors while exposing only allowlisted field names; identify pin-move errors separately.\n• Regression fixtures for coordinate-only updates, editor metadata and structured validation responses.\nLimitations: precise live 422 cause unconfirmed; native compilation and live retry pending. Drawing filters deferred to the next milestone; camera and media unchanged.\nAdded:\n• Fetch selected sheet's linked original PDF (refresh sheet metadata when needed), keeping processed image coordinates and a raster fallback. Render original on demand with Core Graphics tiles at zoom resolution; directly render PDF in precision loupe. Source label and compare option.\n• Guard PDF page identity, rotation and aspect ratio; secure original URL download and regression fixtures for source selection and coordinate compatibility.\nLimitations: 60 MiB per file, original access and actual PDF/raster registration must be checked on-device; raster-only/rotated/mismatched originals retain processed display. Original PDFs containing raster scans remain limited by embedded resolution. Native compilation and live rendering pending.\nAdded:\n• Editable automatic title suggestions for newly placed task pins: nearby room label and identifier pairs inferred from repeated typography, relative position and identifier patterns observed on the actual drawing; no fixed room-name dictionary or project-specific identifier formats. Reject isolated trade tags and ambiguous matches.\n• Fallback uses highest visible project-wide task sequence + 1 (estimated, not reserved); if unavailable, Task. Never replaces manually entered title. No external document recognition service or extra task write.\nLimitations: first-pass room-label heuristic does not infer wall-enclosed room boundaries; requires corroborating name/identifier pairs containing a numeric component; isolated, unusual or ambiguous labels intentionally fall back. Native PDF/Vision and live project numbering require verification.\nFixed:\n• Resolve macOS contract-test geometry compilation by explicitly importing CoreGraphics and converting coordinate operands before arithmetic; remove redundant markup switch warning. Adaptive recognition behavior unchanged.\nValidation: owner reported processed raster 2308 × 1731 still displayed; original source not reached.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.24-b100027/AstraIOS-unsigned.ipa",
-          "size": 2349835,
-          "sha256": "06859ad7892fcfefdd058237aa855253f7caa3bb90727c35200f57fe341a2992",
           "minOSVersion": "17.0"
         }
       ],

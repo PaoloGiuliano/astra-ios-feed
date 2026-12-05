@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.59",
-      "versionDate": "2026-12-05T16:59:45Z",
-      "versionDescription": "UX iteration 1 — fewer taps:\n• Drawings and Tasks are direct tabs. Switch projects from their top toolbar; sync/offline status and recovery remain accessible from the cloud icon. Capture, Recovery and Settings remain direct tabs.\n• Tap a drawing with one known revision to open it directly. Multiple revisions require an explicit choice; row ellipsis opens revisions and drawing details. Compact catalogue actions.\n• New task in Tasks toolbar; Photos, 360° and Gallery immediately beneath task title. All existing v56–v58 features retained. No changes to Fieldwire writes, permissions or camera/upload engines. Native build and device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.59-b100067/AstraIOS-unsigned.ipa",
-      "size": 4412747,
-      "sha256": "06255f94cf900b3a416c62a3a57e855307c7c4f417801570bba454d737523fce",
+      "version": "0.0.61",
+      "versionDate": "2026-12-05T17:45:26Z",
+      "versionDescription": "UX iteration: visual drawings and task conversation.\n• Fieldwire folder catalogue and switcher show drawing thumbnails on every row when available; documented lightweight sheet thumbnail URL or downloaded revision. No full sheet downloads for previews. Labels identify preview revision.\n• Task details is a chronological conversation: comments, activity, photo previews and pending captures together. Header Edit, Gallery, Details and Drawing; bottom regular/360° camera and comment composer. Tap media to open. Existing task comment confirmation and queue safety retained. v60 folders and v58 tools included; native build and device tests pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.61-b100068/AstraIOS-unsigned.ipa",
+      "size": 4586488,
+      "sha256": "b337907fd14241ecb7c13dca3d0c5b525aede77a0e92f333e6c2d7e096d5c519",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.61",
+          "buildVersion": "100068",
+          "date": "2026-12-05T17:45:26Z",
+          "localizedDescription": "UX iteration: visual drawings and task conversation.\n• Fieldwire folder catalogue and switcher show drawing thumbnails on every row when available; documented lightweight sheet thumbnail URL or downloaded revision. No full sheet downloads for previews. Labels identify preview revision.\n• Task details is a chronological conversation: comments, activity, photo previews and pending captures together. Header Edit, Gallery, Details and Drawing; bottom regular/360° camera and comment composer. Tap media to open. Existing task comment confirmation and queue safety retained. v60 folders and v58 tools included; native build and device tests pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.61-b100068/AstraIOS-unsigned.ipa",
+          "size": 4586488,
+          "sha256": "b337907fd14241ecb7c13dca3d0c5b525aede77a0e92f333e6c2d7e096d5c519",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.59",
           "buildVersion": "100067",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.33-b100038/AstraIOS-unsigned.ipa",
           "size": 2624635,
           "sha256": "7e123b18623184921f9871a8422348cfd9153c6c8c7a8872551bda8270b01fed",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.32",
-          "buildVersion": "100036",
-          "date": "2026-12-02T22:06:35Z",
-          "localizedDescription": "Changed:\n• Tap outside an existing selected markup to save its verified Fieldwire edit and deselect after success. Local drafts remain locally saved; first publication still explicit. Failed saves retain the pending edit for review. Subtle dashed selection outline for all editable markups, including freehand/highlighter/text; hidden in loupe.\nAdded:\n• Task-specific capture session with visible destination and automatic queue association of each saved original. Consecutive capture and restore live preview when previously active. Recover pending downloads only to the same approved target; otherwise retain original for manual association.\n• Foreground automatic upload for explicitly authorized capture jobs when Fieldwire is reachable, one at a time, existing stable attachment/bubble IDs and thumbnail pipeline. Stage progress and per-job pause. No automatic resend of ambiguous transfer/register/link or failed mutation; old manual jobs not opted in. Lock/identity/credential changes revoke automatic consent.\n• Regression fixtures for automatic eligibility and persisted consent.\nLimitations: no background upload while app closed, selected unlocked project required, camera session must be exited, failed association leaves original for manual queue. Native compile/device/live verification pending; PDF renderer unchanged.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.32-b100036/AstraIOS-unsigned.ipa",
-          "size": 2580356,
-          "sha256": "ec68932d239a3c92d6b4bab134294a213312a4c374aa62beec68c56ad623ea68",
           "minOSVersion": "17.0"
         }
       ],

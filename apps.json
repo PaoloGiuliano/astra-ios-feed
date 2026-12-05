@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.56",
-      "versionDate": "2026-12-05T15:41:09Z",
-      "versionDescription": "Drawing orientation and revision comparison:\n• Drawing navigation menu > Rotate drawing: read-only inspection with 90° rotations, fit and pinch zoom.\n• Compare revisions: explicitly select another revision of the same sheet; independent side-by-side zoom, opacity overlay and red/blue pixel change highlighting after manual alignment confirmation.\n• Downloaded revisions work offline; overlay/differences require matching aspect ratios and visually confirmed alignment. Rasterized previews, no pins or markups in inspection mode. Original drawing coordinates and Fieldwire data unchanged.\nNative build and device testing pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.56-b100065/AstraIOS-unsigned.ipa",
-      "size": 4246586,
-      "sha256": "e552820b848feab344f238a88045175e589e5fba4ab256989104f312d41642d7",
+      "version": "0.0.57",
+      "versionDate": "2026-12-05T16:01:00Z",
+      "versionDescription": "Spatial drawing navigation:\n• Three-dot drawing menu > Floor-to-floor / Cross-discipline: suggested drawings by explicit floor labels and discipline names/prefixes, plus searchable full catalogue.\n• Choose exact destination revision; open normally or manually match the current source location to a tapped destination point. Pinch/pan previews, verify point and open at location.\n• Destination geometry and SHA-256 rechecked; no automatic coordinate mapping, no persistent alignment, no server writes. Downloaded drawings supported offline. v56 comparison remains included; revision and native device tests pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.57-b100066/AstraIOS-unsigned.ipa",
+      "size": 4327801,
+      "sha256": "75e4ec531a15e8c62555a397c4910904ef8dc419917c8c12797156a990cdbfa6",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.57",
+          "buildVersion": "100066",
+          "date": "2026-12-05T16:01:00Z",
+          "localizedDescription": "Spatial drawing navigation:\n• Three-dot drawing menu > Floor-to-floor / Cross-discipline: suggested drawings by explicit floor labels and discipline names/prefixes, plus searchable full catalogue.\n• Choose exact destination revision; open normally or manually match the current source location to a tapped destination point. Pinch/pan previews, verify point and open at location.\n• Destination geometry and SHA-256 rechecked; no automatic coordinate mapping, no persistent alignment, no server writes. Downloaded drawings supported offline. v56 comparison remains included; revision and native device tests pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.57-b100066/AstraIOS-unsigned.ipa",
+          "size": 4327801,
+          "sha256": "75e4ec531a15e8c62555a397c4910904ef8dc419917c8c12797156a990cdbfa6",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.56",
           "buildVersion": "100065",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.31-b100035/AstraIOS-unsigned.ipa",
           "size": 2551016,
           "sha256": "3be875fd36db64900c3b525d5289b7b5d653148efdee1cdb8dcedd51f22d24ee",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.30",
-          "buildVersion": "100034",
-          "date": "2026-12-02T19:25:13Z",
-          "localizedDescription": "Added:\n• Freehand, highlighter, rectangular cloud and selected-markup stroke thickness, arc size and opacity controls. Documented Fieldwire geometry and style readback; existing arrows and text retained.\n• Distance, rectangular area and perimeter; fresh sheet meters_per_pixel or manual local known-length calibration (mm/cm/m/in/ft). Stored measurements retain captured scale; metric output.\n• Regression fixtures for calibration, geometry, style and supported markup roundtrips.\nLimitations: distance can publish using documented measurement style only when saved calibration matches fresh Fieldwire scale; published distances display read-only. Area/perimeter and locally overridden scales remain local. No server scale mutation. Paths move but do not resize, max 512 points per path. Native compile and live tests pending; renderer, camera and filters unchanged.\nFixed:\n• Preserve unchanged markup style values and verify JSON numeric widths without requiring a Swift Int; cover fractional stroke width, opacity and readback mismatch. Fix Codemagic markup regression assertion at line 50.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.30-b100034/AstraIOS-unsigned.ipa",
-          "size": 2553492,
-          "sha256": "cc379a1729afa8779036d8b6c20c2f64a4f9c7dd5bb07770196c15b175b2695e",
           "minOSVersion": "17.0"
         }
       ],

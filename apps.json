@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.64",
-      "versionDate": "2026-12-05T20:50:18Z",
-      "versionDescription": "Saved stairs:\n• Drawing viewer stairs icon or gear > Tools > Floor-to-floor. Choose destination, tap stairs on Source location and Destination, name and confirm, Save stair link & open. Tap a saved stair from either floor to jump; trash removes both directions. Local per-account/project storage; exact revision and loaded file checks. No whole-floor registration or Fieldwire writes.\n• Placement status picker uses true Fieldwire colors and selected checkmark. Manual Refresh statuses removed; automatic loading on drawing open, reload and reconnect. Native/device validation pending.\n• Native drawing hyperlinks: link-plus toolbar > tap drawing > choose target > title > Create hyperlink. Actual Fieldwire description displayed as a compact link label, existing links load automatically. Tap to open directly when one eligible revision, otherwise choose revision. Creation requires online write authorization and supported raster; readback required. Device/live API validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.64-b100073/AstraIOS-unsigned.ipa",
-      "size": 4887264,
-      "sha256": "d38b8cdd0109b444f94af413ae38b6e7004275dafc2916ca0c3e3258011f0046",
+      "version": "0.0.65",
+      "versionDate": "2026-12-05T23:12:31Z",
+      "versionDescription": "Fewer taps:\n• Saved stairs/floor-to-floor moved to Drawing settings > Tools. Existing saved links retained; link-plus stays directly available.\n• Tap task status to change it immediately. Edit task > Done commits and closes. Create task and Send comment no longer prompt Save and sync; new tasks open directly from either workspace. Create & place another remains available for rapid pin placement. Status choices use Fieldwire colours.\n• Publish markup, Done on shared markup edit, tap pin move destination and Request PDF no longer require extra confirmation. Deletion and recovery confirmations remain. Durable local queues, conflict/readback checks retained; pending attribute edit restrictions unchanged. Native and device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.65-b100075/AstraIOS-unsigned.ipa",
+      "size": 4916249,
+      "sha256": "da456f87b4b0fb918f0391bba403bb8780e851ab0f19fd138f8b19c9016aee95",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.65",
+          "buildVersion": "100075",
+          "date": "2026-12-05T23:12:31Z",
+          "localizedDescription": "Fewer taps:\n• Saved stairs/floor-to-floor moved to Drawing settings > Tools. Existing saved links retained; link-plus stays directly available.\n• Tap task status to change it immediately. Edit task > Done commits and closes. Create task and Send comment no longer prompt Save and sync; new tasks open directly from either workspace. Create & place another remains available for rapid pin placement. Status choices use Fieldwire colours.\n• Publish markup, Done on shared markup edit, tap pin move destination and Request PDF no longer require extra confirmation. Deletion and recovery confirmations remain. Durable local queues, conflict/readback checks retained; pending attribute edit restrictions unchanged. Native and device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.65-b100075/AstraIOS-unsigned.ipa",
+          "size": 4916249,
+          "sha256": "da456f87b4b0fb918f0391bba403bb8780e851ab0f19fd138f8b19c9016aee95",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.64",
           "buildVersion": "100073",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.37-b100042/AstraIOS-unsigned.ipa",
           "size": 2817398,
           "sha256": "85128f9e5cd0eba0b0430c2ed20aeb753b9b6599c1eb5dcae7305c97718c624c",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.36",
-          "buildVersion": "100041",
-          "date": "2026-12-03T01:24:27Z",
-          "localizedDescription": "Fixed:\n• Automatic photo recovery after weak/offline network, app restart and transient login failure; retain consent and use bounded retry backoff.\n• Remember last authorized selected project and restore on saved-key reconnect. Home sync status and explicit recovery approval for v35-paused cached originals.\n• Recover interrupted storage before registration with same verified bytes/filename; reconcile attachment and task link using original stable IDs before retry. Never purge unverified originals.\nLimitations: foreground only; first upgrade may require selecting original project once and explicitly resuming older paused jobs. Renewed storage authorization can create an unlinked object; no new attachment/bubble IDs. Native/live failure tests pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.36-b100041/AstraIOS-unsigned.ipa",
-          "size": 2727433,
-          "sha256": "88ee6267cd9871fdb581918f4870e1816498dc5099a3e3c4d4fa101a092ec751",
           "minOSVersion": "17.0"
         }
       ],

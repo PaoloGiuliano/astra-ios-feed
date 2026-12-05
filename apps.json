@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.53",
-      "versionDate": "2026-12-05T04:37:05Z",
-      "versionDescription": "Drawing navigation batch 1:\n• Previous/next drawing, back/forward history and direct revision picker.\n• Open-sheet tabs (up to 12) with saved positions and full-screen mode.\n• Raster and registered-vector minimap, named saved locations, and find/previous/next visible task pin.\n• Explicit revision selection when ambiguous; local account/project preferences; no Fieldwire writes.\nNative build and device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.53-b100062/AstraIOS-unsigned.ipa",
-      "size": 3821358,
-      "sha256": "23746e66e7f4c9fd376eb8eeda58f0b21ad6f673ea0d9127c46d34c82d726087",
+      "version": "0.0.54",
+      "versionDate": "2026-12-05T05:05:20Z",
+      "versionDescription": "Drawing discovery batch 2:\n• Find Task Pin retained; previous/next task pin removed.\n• Fieldwire folders, read-only manual/automatic drawing hyperlinks and optional tappable link markers.\n• On-device drawing text search and detected exact sheet references; project text search scans downloaded revisions and opens exact results.\n• Downloaded drawing thumbnail grid and personal drawing collections.\nNo new Fieldwire writes. Search/preview coverage depends on downloaded data; native PDF scanned text and rotated PDF text are not indexed. Native build and live API validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.54-b100063/AstraIOS-unsigned.ipa",
+      "size": 4019655,
+      "sha256": "6914fc1f0cc1ebab1b6496f1e3ab9a80a3970f5e961399df205eeace8ece3a47",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.54",
+          "buildVersion": "100063",
+          "date": "2026-12-05T05:05:20Z",
+          "localizedDescription": "Drawing discovery batch 2:\n• Find Task Pin retained; previous/next task pin removed.\n• Fieldwire folders, read-only manual/automatic drawing hyperlinks and optional tappable link markers.\n• On-device drawing text search and detected exact sheet references; project text search scans downloaded revisions and opens exact results.\n• Downloaded drawing thumbnail grid and personal drawing collections.\nNo new Fieldwire writes. Search/preview coverage depends on downloaded data; native PDF scanned text and rotated PDF text are not indexed. Native build and live API validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.54-b100063/AstraIOS-unsigned.ipa",
+          "size": 4019655,
+          "sha256": "6914fc1f0cc1ebab1b6496f1e3ab9a80a3970f5e961399df205eeace8ece3a47",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.53",
           "buildVersion": "100062",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
           "size": 2406153,
           "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.27",
-          "buildVersion": "100030",
-          "date": "2026-12-02T17:41:33Z",
-          "localizedDescription": "Changed:\n• Replace individually rendered PDF tiles with a single background vector render of the complete visible viewport, including 28% overscan per side. Swap completed viewports atomically, reuse cached regions during nearby pans, coalesce rapid gestures, and retain a whole-view fallback when moving outside cached coverage.\n• Bounded two-image cache, 8 megapixels/4096 pixels per rendered image, latest-only request scheduling and memory-warning trimming. No changes to registered sheet coordinates, task pins, markups, room recognition, or camera uploads.\n• Precision loupe samples the completed viewport rather than synchronously rendering the PDF for every finger movement; may be softer than a dedicated vector loupe.\nAdded:\n• Offline viewport planning fixtures for overscan reuse, zoom changes, edges and pixel budget.\nLimitations: native device performance not measured; PDF registration at drawing open unchanged. Long PDF draws cannot be interrupted mid-call. Uncached pans temporarily use the processed raster until the new viewport is ready.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.27-b100030/AstraIOS-unsigned.ipa",
-          "size": 2404660,
-          "sha256": "96e243b9ba119fa8e30c63d057395158f117ce2e0b0717af87f1f4b296f3ae7e",
           "minOSVersion": "17.0"
         }
       ],

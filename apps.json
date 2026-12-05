@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.54",
-      "versionDate": "2026-12-05T05:05:20Z",
-      "versionDescription": "Drawing discovery batch 2:\n• Find Task Pin retained; previous/next task pin removed.\n• Fieldwire folders, read-only manual/automatic drawing hyperlinks and optional tappable link markers.\n• On-device drawing text search and detected exact sheet references; project text search scans downloaded revisions and opens exact results.\n• Downloaded drawing thumbnail grid and personal drawing collections.\nNo new Fieldwire writes. Search/preview coverage depends on downloaded data; native PDF scanned text and rotated PDF text are not indexed. Native build and live API validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.54-b100063/AstraIOS-unsigned.ipa",
-      "size": 4019655,
-      "sha256": "6914fc1f0cc1ebab1b6496f1e3ab9a80a3970f5e961399df205eeace8ece3a47",
+      "version": "0.0.55",
+      "versionDate": "2026-12-05T14:57:31Z",
+      "versionDescription": "Drawing/task integration:\n• Open drawing at task pin from task details, select exact revision; focused pin is visible even if filtered.\n• Optional pin clustering at low zoom; tap a group to select a task and zoom to it.\n• Drawing list task counts, open/tracked status counts and per-drawing summary with cached or explicitly checked photo availability.\n• Move an existing task to another drawing with explicit revision/position confirmation; queued, digest/preflight checked and verified before updating lists. Online initiation only.\nNative compilation and live relocation testing pending. Test on a disposable task first.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.55-b100064/AstraIOS-unsigned.ipa",
+      "size": 4149296,
+      "sha256": "45aa2e2448087ffdb70c77471f8296d32f3e44ac4215aea56235bf96027aa75e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.55",
+          "buildVersion": "100064",
+          "date": "2026-12-05T14:57:31Z",
+          "localizedDescription": "Drawing/task integration:\n• Open drawing at task pin from task details, select exact revision; focused pin is visible even if filtered.\n• Optional pin clustering at low zoom; tap a group to select a task and zoom to it.\n• Drawing list task counts, open/tracked status counts and per-drawing summary with cached or explicitly checked photo availability.\n• Move an existing task to another drawing with explicit revision/position confirmation; queued, digest/preflight checked and verified before updating lists. Online initiation only.\nNative compilation and live relocation testing pending. Test on a disposable task first.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.55-b100064/AstraIOS-unsigned.ipa",
+          "size": 4149296,
+          "sha256": "45aa2e2448087ffdb70c77471f8296d32f3e44ac4215aea56235bf96027aa75e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.54",
           "buildVersion": "100063",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
           "size": 2496654,
           "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.28",
-          "buildVersion": "100031",
-          "date": "2026-12-02T18:07:34Z",
-          "localizedDescription": "Changed:\n• Default PDF rendering now caches the entire aligned sheet at uniform resolution, upgrades in discrete zoom-dependent resolution levels, and retains the highest completed level while panning or zooming out. No new render due solely to panning within the sheet.\n• Bounded whole-sheet budget of 8/16/24 megapixels based on device physical memory (8192 px side cap), one retained complete image, one background render in flight; reduce budget on memory warnings.\n• Explicit Maximum detail (local) option retains prior viewport mode for extreme zoom, where whole-sheet resolution is capped. Default remains uniform full sheet. No coordinate, markup, task, or camera changes.\nAdded:\n• Whole-sheet planning fixtures for pan invariance, zoom tiers, reuse, mode separation and memory budgets.\nLimitations: full-sheet maximum zoom sharpness is bounded by memory; larger whole-page rendering may take longer than a viewport. Native build and device performance pending.\nValidation: owner accepted uniform full-sheet rendering.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.28-b100031/AstraIOS-unsigned.ipa",
-          "size": 2406153,
-          "sha256": "b3d64b6a910cd42797baea05f2b0925823d31e186f3fbe7c3225a237235e5db0",
           "minOSVersion": "17.0"
         }
       ],

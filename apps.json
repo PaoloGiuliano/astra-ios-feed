@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.55",
-      "versionDate": "2026-12-05T14:57:31Z",
-      "versionDescription": "Drawing/task integration:\n• Open drawing at task pin from task details, select exact revision; focused pin is visible even if filtered.\n• Optional pin clustering at low zoom; tap a group to select a task and zoom to it.\n• Drawing list task counts, open/tracked status counts and per-drawing summary with cached or explicitly checked photo availability.\n• Move an existing task to another drawing with explicit revision/position confirmation; queued, digest/preflight checked and verified before updating lists. Online initiation only.\nNative compilation and live relocation testing pending. Test on a disposable task first.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.55-b100064/AstraIOS-unsigned.ipa",
-      "size": 4149296,
-      "sha256": "45aa2e2448087ffdb70c77471f8296d32f3e44ac4215aea56235bf96027aa75e",
+      "version": "0.0.56",
+      "versionDate": "2026-12-05T15:41:09Z",
+      "versionDescription": "Drawing orientation and revision comparison:\n• Drawing navigation menu > Rotate drawing: read-only inspection with 90° rotations, fit and pinch zoom.\n• Compare revisions: explicitly select another revision of the same sheet; independent side-by-side zoom, opacity overlay and red/blue pixel change highlighting after manual alignment confirmation.\n• Downloaded revisions work offline; overlay/differences require matching aspect ratios and visually confirmed alignment. Rasterized previews, no pins or markups in inspection mode. Original drawing coordinates and Fieldwire data unchanged.\nNative build and device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.56-b100065/AstraIOS-unsigned.ipa",
+      "size": 4246586,
+      "sha256": "e552820b848feab344f238a88045175e589e5fba4ab256989104f312d41642d7",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.56",
+          "buildVersion": "100065",
+          "date": "2026-12-05T15:41:09Z",
+          "localizedDescription": "Drawing orientation and revision comparison:\n• Drawing navigation menu > Rotate drawing: read-only inspection with 90° rotations, fit and pinch zoom.\n• Compare revisions: explicitly select another revision of the same sheet; independent side-by-side zoom, opacity overlay and red/blue pixel change highlighting after manual alignment confirmation.\n• Downloaded revisions work offline; overlay/differences require matching aspect ratios and visually confirmed alignment. Rasterized previews, no pins or markups in inspection mode. Original drawing coordinates and Fieldwire data unchanged.\nNative build and device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.56-b100065/AstraIOS-unsigned.ipa",
+          "size": 4246586,
+          "sha256": "e552820b848feab344f238a88045175e589e5fba4ab256989104f312d41642d7",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.55",
           "buildVersion": "100064",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.30-b100034/AstraIOS-unsigned.ipa",
           "size": 2553492,
           "sha256": "cc379a1729afa8779036d8b6c20c2f64a4f9c7dd5bb07770196c15b175b2695e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.29",
-          "buildVersion": "100032",
-          "date": "2026-12-02T19:04:35Z",
-          "localizedDescription": "Added:\n• Drawing filters panel with independent task-pin and markup visibility, multiple status/category/assignee choices, exact Fieldwire tag and task-content filtering. OR within groups, AND between groups; visible/total placed pin count and reset.\n• Project-specific saved filter preferences; real directory names, retained unavailable IDs, read-only tag query scoped to the drawing. Existing Tasks list stays unfiltered.\n• On-demand task bubble classification for panoramas, ordinary photos, files/drawings, video/other and tasks without media. No media downloads, sequential bounded batches of 60, progress and explicit continue/retry; unknown content never treated as empty.\n• Contract fixtures for filter combinations, scope, persistence and media classification.\nLimitations: single exact tag typed manually; content classification uses bubble kinds, not attachment MIME inspection. Large drawings require additional scan batches. Native compile and live API/device tests pending. No renderer or server mutation changes.\nValidation: owner accepted drawing filters for now.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.29-b100032/AstraIOS-unsigned.ipa",
-          "size": 2496654,
-          "sha256": "cca7f0eb221c253a35f10aaf67fefa36cc83160346f3cd34c15cdf98f0b39a55",
           "minOSVersion": "17.0"
         }
       ],

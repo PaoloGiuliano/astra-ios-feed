@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.62",
-      "versionDate": "2026-12-05T18:10:31Z",
-      "versionDescription": "UX feedback patch:\n• Drawings, Tasks and Settings only. Task cameras remain inside tasks; old local recovery under Settings > Testing. No original deletion.\n• Organized Tasks workspace: group by Fieldwire status, drawing or category; task number descending, group counts, collapse sections, search and assigned-to-me when identity matches.\n• Conversation photo thumbnails match actual image proportions, centered with no unused wide card area; 360° badge retained. UUID photo names hidden. Existing conversation/capture/sync unchanged. Native and device validation pending.\n• Capture previews appear from local images immediately after returning to the task; scoped in-memory cache bridges upload, task activity reloads automatically, and delayed server thumbnails are retried with bounded read-only checks. No manual refresh required in normal capture flow; live device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.62-b100070/AstraIOS-unsigned.ipa",
-      "size": 4661538,
-      "sha256": "7e27fb4a3d870d3e09837e0c04bc327909cea520b9d0e91c62ffeb6873906d26",
+      "version": "0.0.63",
+      "versionDate": "2026-12-05T19:00:30Z",
+      "versionDescription": "Drawing UX feedback:\n• Stable catalogue layout: cached/fresh drawing and folder snapshots together; no flashing inline loading rows; status icon for details and retry. Task count line reserved.\n• Drawing viewer: direct previous/next drawing, search, open drawings and Find Task Pin. Drawing name switches sheets, pin count opens task list. Gear opens a compact segmented Tools / View / Source panel with a two-column action grid, view switches and rendering options. No oversized utility menu.\n• Pin clustering defaults OFF. Existing task conversation retained. Native build/device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.63-b100071/AstraIOS-unsigned.ipa",
+      "size": 4709071,
+      "sha256": "2f606c227e713470bac44ffafbf872291755a68fb355f8cc9d8b98f360469ed0",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.63",
+          "buildVersion": "100071",
+          "date": "2026-12-05T19:00:30Z",
+          "localizedDescription": "Drawing UX feedback:\n• Stable catalogue layout: cached/fresh drawing and folder snapshots together; no flashing inline loading rows; status icon for details and retry. Task count line reserved.\n• Drawing viewer: direct previous/next drawing, search, open drawings and Find Task Pin. Drawing name switches sheets, pin count opens task list. Gear opens a compact segmented Tools / View / Source panel with a two-column action grid, view switches and rendering options. No oversized utility menu.\n• Pin clustering defaults OFF. Existing task conversation retained. Native build/device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.63-b100071/AstraIOS-unsigned.ipa",
+          "size": 4709071,
+          "sha256": "2f606c227e713470bac44ffafbf872291755a68fb355f8cc9d8b98f360469ed0",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.62",
           "buildVersion": "100070",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.35-b100040/AstraIOS-unsigned.ipa",
           "size": 2704709,
           "sha256": "204f26a5216d46f4e726620452fe63fd4edbd2fb0fd5a874966c9bda163782d2",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.34",
-          "buildVersion": "100039",
-          "date": "2026-12-02T22:59:53Z",
-          "localizedDescription": "Added:\n• Explicit Fast / HDR still-image controls with readback, zero timer and preservation of reported JPEG format. Show actual mode/filter/timer/resolution; unsupported firmware settings reported.\n• Faster sequential camera status polling (300 ms instead of 750 ms); no repeated shutter. Detailed camera response, status, preview stop/restart and download/store timings.\n• Bounded capture preview layout to address blank-screen reports.\nLimitations: hardware exposure/stitching still determines capture speed. Native/device validation pending; Fieldwire upload/cache unchanged.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.34-b100039/AstraIOS-unsigned.ipa",
-          "size": 2668647,
-          "sha256": "e524ed6cff9f267356b236a7a3c3c58a1b75bce6dec2f457ea633b2da31fe19e",
           "minOSVersion": "17.0"
         }
       ],

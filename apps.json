@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.50",
-      "versionDate": "2026-12-04T21:04:18Z",
-      "versionDescription": "Added:\n• Flash/torch toggle floats inside the bottom-right corner of the live camera preview, with a compact high-contrast circular control; behavior unchanged.\n• Quick drawing switcher: tap drawing title, search project drawings, choose exact revision, switch in place without stacking drawing viewers.\n• Cache-first drawing/revision lists and downloaded revision indicators; offline undownloaded revisions disabled.\n• Protect unfinished markup/pin interactions and scope; existing renderer and sync unchanged.\nNative build/device tests pending. Remembered zoom and position are not yet included.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.50-b100059/AstraIOS-unsigned.ipa",
-      "size": 3640633,
-      "sha256": "d063407067b6fdbc37ef3fb236401cbf76eb9642802d154e1b101c7ac9149e2c",
+      "version": "0.0.52",
+      "versionDate": "2026-12-05T00:47:56Z",
+      "versionDescription": "Added (combined v51–v52):\n• Remember exact revision zoom and viewing position; Fit resets remembered view. Registered PDF/raster share the same coordinate system; native PDF uses PDFKit region restoration.\n• Star favourites and see recently viewed drawings in the main drawing list and quick switcher; search all groups by name or description.\n• Local account/project-scoped preferences; session-only without saved credentials. No Fieldwire changes.\nNative build and device validation pending.\nCompile hotfix: independently type-check drawing viewer layout, loading and presentation groups; extract typed raster callbacks.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.52-b100061/AstraIOS-unsigned.ipa",
+      "size": 3709644,
+      "sha256": "43d437a2000ca01ceb7194f788886df02f087e3b406d768d0d0157b178b711ba",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.52",
+          "buildVersion": "100061",
+          "date": "2026-12-05T00:47:56Z",
+          "localizedDescription": "Added (combined v51–v52):\n• Remember exact revision zoom and viewing position; Fit resets remembered view. Registered PDF/raster share the same coordinate system; native PDF uses PDFKit region restoration.\n• Star favourites and see recently viewed drawings in the main drawing list and quick switcher; search all groups by name or description.\n• Local account/project-scoped preferences; session-only without saved credentials. No Fieldwire changes.\nNative build and device validation pending.\nCompile hotfix: independently type-check drawing viewer layout, loading and presentation groups; extract typed raster callbacks.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.52-b100061/AstraIOS-unsigned.ipa",
+          "size": 3709644,
+          "sha256": "43d437a2000ca01ceb7194f788886df02f087e3b406d768d0d0157b178b711ba",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.50",
           "buildVersion": "100059",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.26-b100029/AstraIOS-unsigned.ipa",
           "size": 2391397,
           "sha256": "258d84beb060951894faccbfa3e09b77ad80a620e658d6d02094359e176e66f0",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.25",
-          "buildVersion": "100028",
-          "date": "2026-12-02T17:17:30Z",
-          "localizedDescription": "Fixed:\n• Retrieve fresh sheet metadata and try both linked original_url and the sheet_upload_id original file; validate the actual PDF page before switching the renderer. Remove redundant original-dimension metadata rejection; preserve actual raster coordinates and PDF geometry guard.\n• Original drawing downloads allow up to three revalidated HTTPS storage redirects without API credentials and use a drawing-only 128 MiB cap.\nAdded:\n• Source diagnostics with copyable safe failure stages; explicitly request a single-revision Fieldwire PDF export if direct sources fail. Poll only the returned job ID, no plan edits, no additional overlay layers requested.\n• Contract fixtures for linked upload isolation and scoped export requests.\nLimitations: actual original/linked upload responses unavailable; PDF export resolution and geometry require live verification. Rotated or incompatible PDF pages remain raster fallback. Tile package format not implemented. Native build and device verification pending.\nValidation: owner confirmed both original PDF routes return a PDF rejected by geometry check.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.25-b100028/AstraIOS-unsigned.ipa",
-          "size": 2377355,
-          "sha256": "0a0b52006a657c12eec9b9b9ba7ff810be0d8caf00849694d00f0ed0872e5a5b",
           "minOSVersion": "17.0"
         }
       ],

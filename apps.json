@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.61",
-      "versionDate": "2026-12-05T17:45:26Z",
-      "versionDescription": "UX iteration: visual drawings and task conversation.\n• Fieldwire folder catalogue and switcher show drawing thumbnails on every row when available; documented lightweight sheet thumbnail URL or downloaded revision. No full sheet downloads for previews. Labels identify preview revision.\n• Task details is a chronological conversation: comments, activity, photo previews and pending captures together. Header Edit, Gallery, Details and Drawing; bottom regular/360° camera and comment composer. Tap media to open. Existing task comment confirmation and queue safety retained. v60 folders and v58 tools included; native build and device tests pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.61-b100068/AstraIOS-unsigned.ipa",
-      "size": 4586488,
-      "sha256": "b337907fd14241ecb7c13dca3d0c5b525aede77a0e92f333e6c2d7e096d5c519",
+      "version": "0.0.62",
+      "versionDate": "2026-12-05T18:10:31Z",
+      "versionDescription": "UX feedback patch:\n• Drawings, Tasks and Settings only. Task cameras remain inside tasks; old local recovery under Settings > Testing. No original deletion.\n• Organized Tasks workspace: group by Fieldwire status, drawing or category; task number descending, group counts, collapse sections, search and assigned-to-me when identity matches.\n• Conversation photo thumbnails match actual image proportions, centered with no unused wide card area; 360° badge retained. UUID photo names hidden. Existing conversation/capture/sync unchanged. Native and device validation pending.\n• Capture previews appear from local images immediately after returning to the task; scoped in-memory cache bridges upload, task activity reloads automatically, and delayed server thumbnails are retried with bounded read-only checks. No manual refresh required in normal capture flow; live device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.62-b100070/AstraIOS-unsigned.ipa",
+      "size": 4661538,
+      "sha256": "7e27fb4a3d870d3e09837e0c04bc327909cea520b9d0e91c62ffeb6873906d26",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.62",
+          "buildVersion": "100070",
+          "date": "2026-12-05T18:10:31Z",
+          "localizedDescription": "UX feedback patch:\n• Drawings, Tasks and Settings only. Task cameras remain inside tasks; old local recovery under Settings > Testing. No original deletion.\n• Organized Tasks workspace: group by Fieldwire status, drawing or category; task number descending, group counts, collapse sections, search and assigned-to-me when identity matches.\n• Conversation photo thumbnails match actual image proportions, centered with no unused wide card area; 360° badge retained. UUID photo names hidden. Existing conversation/capture/sync unchanged. Native and device validation pending.\n• Capture previews appear from local images immediately after returning to the task; scoped in-memory cache bridges upload, task activity reloads automatically, and delayed server thumbnails are retried with bounded read-only checks. No manual refresh required in normal capture flow; live device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.62-b100070/AstraIOS-unsigned.ipa",
+          "size": 4661538,
+          "sha256": "7e27fb4a3d870d3e09837e0c04bc327909cea520b9d0e91c62ffeb6873906d26",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.61",
           "buildVersion": "100068",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.34-b100039/AstraIOS-unsigned.ipa",
           "size": 2668647,
           "sha256": "e524ed6cff9f267356b236a7a3c3c58a1b75bce6dec2f457ea633b2da31fe19e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.33",
-          "buildVersion": "100038",
-          "date": "2026-12-02T22:41:35Z",
-          "localizedDescription": "Added:\n• Dedicated 360° camera interface; frozen last preview remains visible during capture and resumes automatically. Capture and sync timing diagnostics.\n• New task originals use protected temporary recovery storage and are removed after verified Fieldwire task linkage. Legacy recovery originals untouched.\n• Event-driven foreground sync during capture, original links prioritized over thumbnail processing; eliminate duplicate task preflight and fixed thumbnail waits.\nLimitations: camera HDR settings unchanged; actual internet reachability and concurrent transfer speed depend on device/network. Standalone captures remain recovery files; native/device validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.33-b100038/AstraIOS-unsigned.ipa",
-          "size": 2624635,
-          "sha256": "7e123b18623184921f9871a8422348cfd9153c6c8c7a8872551bda8270b01fed",
           "minOSVersion": "17.0"
         }
       ],

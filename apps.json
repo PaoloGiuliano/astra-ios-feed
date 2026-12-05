@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.57",
-      "versionDate": "2026-12-05T16:01:00Z",
-      "versionDescription": "Spatial drawing navigation:\n• Three-dot drawing menu > Floor-to-floor / Cross-discipline: suggested drawings by explicit floor labels and discipline names/prefixes, plus searchable full catalogue.\n• Choose exact destination revision; open normally or manually match the current source location to a tapped destination point. Pinch/pan previews, verify point and open at location.\n• Destination geometry and SHA-256 rechecked; no automatic coordinate mapping, no persistent alignment, no server writes. Downloaded drawings supported offline. v56 comparison remains included; revision and native device tests pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.57-b100066/AstraIOS-unsigned.ipa",
-      "size": 4327801,
-      "sha256": "75e4ec531a15e8c62555a397c4910904ef8dc419917c8c12797156a990cdbfa6",
+      "version": "0.0.59",
+      "versionDate": "2026-12-05T16:59:45Z",
+      "versionDescription": "UX iteration 1 — fewer taps:\n• Drawings and Tasks are direct tabs. Switch projects from their top toolbar; sync/offline status and recovery remain accessible from the cloud icon. Capture, Recovery and Settings remain direct tabs.\n• Tap a drawing with one known revision to open it directly. Multiple revisions require an explicit choice; row ellipsis opens revisions and drawing details. Compact catalogue actions.\n• New task in Tasks toolbar; Photos, 360° and Gallery immediately beneath task title. All existing v56–v58 features retained. No changes to Fieldwire writes, permissions or camera/upload engines. Native build and device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.59-b100067/AstraIOS-unsigned.ipa",
+      "size": 4412747,
+      "sha256": "06255f94cf900b3a416c62a3a57e855307c7c4f417801570bba454d737523fce",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.59",
+          "buildVersion": "100067",
+          "date": "2026-12-05T16:59:45Z",
+          "localizedDescription": "UX iteration 1 — fewer taps:\n• Drawings and Tasks are direct tabs. Switch projects from their top toolbar; sync/offline status and recovery remain accessible from the cloud icon. Capture, Recovery and Settings remain direct tabs.\n• Tap a drawing with one known revision to open it directly. Multiple revisions require an explicit choice; row ellipsis opens revisions and drawing details. Compact catalogue actions.\n• New task in Tasks toolbar; Photos, 360° and Gallery immediately beneath task title. All existing v56–v58 features retained. No changes to Fieldwire writes, permissions or camera/upload engines. Native build and device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.59-b100067/AstraIOS-unsigned.ipa",
+          "size": 4412747,
+          "sha256": "06255f94cf900b3a416c62a3a57e855307c7c4f417801570bba454d737523fce",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.57",
           "buildVersion": "100066",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.32-b100036/AstraIOS-unsigned.ipa",
           "size": 2580356,
           "sha256": "ec68932d239a3c92d6b4bab134294a213312a4c374aa62beec68c56ad623ea68",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.31",
-          "buildVersion": "100035",
-          "date": "2026-12-02T21:09:34Z",
-          "localizedDescription": "Fixed:\n• Independent text font size and box geometry, regular Helvetica-style text, character wrapping without ellipsis, full multiline editor and font presets. Box grows to accommodate wrapping; existing remote text displayed without mutating its geometry on open.\n• Precision loupe only for creating or resizing point-defined geometric shapes; no freehand, highlighter, text or whole-mark movement loupe.\nRemoved:\n• Numbered-circle tool and display of legacy local circles. Old files are decoded safely and not rewritten on open; future saves omit circles.\n• Manual known-distance calibration and local scale overrides. New measurements use Fieldwire scale only; previous measurement labels retain captured scale.\nLimitations: exact Fieldwire text typography/wrapping requires device comparison; existing local area/perimeter retained. Native compile/live tests pending. Renderer and camera unchanged.\nValidation: owner accepted improved text.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.31-b100035/AstraIOS-unsigned.ipa",
-          "size": 2551016,
-          "sha256": "3be875fd36db64900c3b525d5289b7b5d653148efdee1cdb8dcedd51f22d24ee",
           "minOSVersion": "17.0"
         }
       ],

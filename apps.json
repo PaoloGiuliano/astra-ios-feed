@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.66",
-      "versionDate": "2026-12-06T16:50:11Z",
-      "versionDescription": "Offline project overhaul: automatic foreground download across all enabled projects; every listed task history, original linked attachment and preview, task attributes and directories, tags, drawings, revisions, supported markup and link metadata. Full coverage counts in Sync & offline; missing history visibly distinguished from empty tasks. Cached media opens offline. No fixed 2 GiB quota; free disk guard and file limits remain. Retries and periodic checks while open. Native and live API validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.66-b100077/AstraIOS-unsigned.ipa",
-      "size": 5048807,
-      "sha256": "55c37362b843f5c271dd124da0f8dfeca88c21d0df36c35c1a70a6865792f02c",
+      "version": "0.0.67",
+      "versionDate": "2026-12-06T17:42:54Z",
+      "versionDescription": "Offline optimization phase 1:\n• Balanced offline photos (2048 px regular / 4096×2048 panoramas max), Compact, High and Original global settings. Existing verified originals migrate locally; higher quality requires server original. Pending upload originals and Fieldwire untouched. Online viewing requests full available original.\n• Persistent download checkpoints per enabled project. Resume saved catalogues, histories, media and revision work after interruption; show discovered totals, completed items, actual cache size and last checkpoint. Progress represents known work items, not transfer bytes/time. Storage breakdown per project. Drawing resolution unchanged. Native/device validation pending.\n• Current file received bytes/expected bytes when provided, separate from persistent project counts. Resume interrupted projects first; preserve recent completion schedule. Recover superseded cache files after a successful replacement.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.67-b100078/AstraIOS-unsigned.ipa",
+      "size": 5196027,
+      "sha256": "f85d3ad4398f65bcad2ad58db794cc8cb0b90c5f36efeebf4d7f463df0c29ce1",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.67",
+          "buildVersion": "100078",
+          "date": "2026-12-06T17:42:54Z",
+          "localizedDescription": "Offline optimization phase 1:\n• Balanced offline photos (2048 px regular / 4096×2048 panoramas max), Compact, High and Original global settings. Existing verified originals migrate locally; higher quality requires server original. Pending upload originals and Fieldwire untouched. Online viewing requests full available original.\n• Persistent download checkpoints per enabled project. Resume saved catalogues, histories, media and revision work after interruption; show discovered totals, completed items, actual cache size and last checkpoint. Progress represents known work items, not transfer bytes/time. Storage breakdown per project. Drawing resolution unchanged. Native/device validation pending.\n• Current file received bytes/expected bytes when provided, separate from persistent project counts. Resume interrupted projects first; preserve recent completion schedule. Recover superseded cache files after a successful replacement.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.67-b100078/AstraIOS-unsigned.ipa",
+          "size": 5196027,
+          "sha256": "f85d3ad4398f65bcad2ad58db794cc8cb0b90c5f36efeebf4d7f463df0c29ce1",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.66",
           "buildVersion": "100077",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.39-b100045/AstraIOS-unsigned.ipa",
           "size": 2993002,
           "sha256": "75a19de2949318a2457d1b2043e86dc0591deb0a44177403a4c45147cd0689cc",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.38",
-          "buildVersion": "100043",
-          "date": "2026-12-03T22:22:07Z",
-          "localizedDescription": "Added:\n• Shared production photo synchronization engine and deterministic CI stress tests using isolated simulated transport and real queue files.\n• Codemagic integrity gate, JSON report and replay seed; publication stops on failure.\n• Reject conflicting or duplicate task links before completion.\nLimitations: simulated original upload and link state machine only; physical camera, real API and iOS termination require live tests. Native build and test execution pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.38-b100043/AstraIOS-unsigned.ipa",
-          "size": 2828792,
-          "sha256": "f504f4fa4ac71341e9579cdf8a47c2e229b01b1ea46d5e764d9b59fc171ab70e",
           "minOSVersion": "17.0"
         }
       ],

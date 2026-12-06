@@ -17,19 +17,29 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.65",
-      "versionDate": "2026-12-05T23:12:31Z",
-      "versionDescription": "Fewer taps:\n• Saved stairs/floor-to-floor moved to Drawing settings > Tools. Existing saved links retained; link-plus stays directly available.\n• Tap task status to change it immediately. Edit task > Done commits and closes. Create task and Send comment no longer prompt Save and sync; new tasks open directly from either workspace. Create & place another remains available for rapid pin placement. Status choices use Fieldwire colours.\n• Publish markup, Done on shared markup edit, tap pin move destination and Request PDF no longer require extra confirmation. Deletion and recovery confirmations remain. Durable local queues, conflict/readback checks retained; pending attribute edit restrictions unchanged. Native and device testing pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.65-b100075/AstraIOS-unsigned.ipa",
-      "size": 4916249,
-      "sha256": "da456f87b4b0fb918f0391bba403bb8780e851ab0f19fd138f8b19c9016aee95",
+      "version": "0.0.66",
+      "versionDate": "2026-12-06T16:50:11Z",
+      "versionDescription": "Offline project overhaul: automatic foreground download across all enabled projects; every listed task history, original linked attachment and preview, task attributes and directories, tags, drawings, revisions, supported markup and link metadata. Full coverage counts in Sync & offline; missing history visibly distinguished from empty tasks. Cached media opens offline. No fixed 2 GiB quota; free disk guard and file limits remain. Retries and periodic checks while open. Native and live API validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.66-b100077/AstraIOS-unsigned.ipa",
+      "size": 5048807,
+      "sha256": "55c37362b843f5c271dd124da0f8dfeca88c21d0df36c35c1a70a6865792f02c",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.66",
+          "buildVersion": "100077",
+          "date": "2026-12-06T16:50:11Z",
+          "localizedDescription": "Offline project overhaul: automatic foreground download across all enabled projects; every listed task history, original linked attachment and preview, task attributes and directories, tags, drawings, revisions, supported markup and link metadata. Full coverage counts in Sync & offline; missing history visibly distinguished from empty tasks. Cached media opens offline. No fixed 2 GiB quota; free disk guard and file limits remain. Retries and periodic checks while open. Native and live API validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.66-b100077/AstraIOS-unsigned.ipa",
+          "size": 5048807,
+          "sha256": "55c37362b843f5c271dd124da0f8dfeca88c21d0df36c35c1a70a6865792f02c",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.65",
           "buildVersion": "100075",
           "date": "2026-12-05T23:12:31Z",
-          "localizedDescription": "Fewer taps:\n• Saved stairs/floor-to-floor moved to Drawing settings > Tools. Existing saved links retained; link-plus stays directly available.\n• Tap task status to change it immediately. Edit task > Done commits and closes. Create task and Send comment no longer prompt Save and sync; new tasks open directly from either workspace. Create & place another remains available for rapid pin placement. Status choices use Fieldwire colours.\n• Publish markup, Done on shared markup edit, tap pin move destination and Request PDF no longer require extra confirmation. Deletion and recovery confirmations remain. Durable local queues, conflict/readback checks retained; pending attribute edit restrictions unchanged. Native and device testing pending.",
+          "localizedDescription": "Fewer taps:\n• Saved stairs/floor-to-floor moved to Drawing settings > Tools. Existing saved links retained; link-plus stays directly available.\n• Tap task status to change it immediately. Edit task > Done commits and closes. Create task and Send comment no longer prompt Save and sync; new tasks open directly from either workspace. Create & place another remains available for rapid pin placement. Status choices use Fieldwire colours.\n• Publish markup, Done on shared markup edit, tap pin move destination and Request PDF no longer require extra confirmation. Deletion and recovery confirmations remain. Durable local queues, conflict/readback checks retained; pending attribute edit restrictions unchanged. Native and device testing pending.\n• Task editor and task details Done controls align with the conversation's top-left Done; edit title uses inline navigation style.",
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.65-b100075/AstraIOS-unsigned.ipa",
           "size": 4916249,
           "sha256": "da456f87b4b0fb918f0391bba403bb8780e851ab0f19fd138f8b19c9016aee95",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.38-b100043/AstraIOS-unsigned.ipa",
           "size": 2828792,
           "sha256": "f504f4fa4ac71341e9579cdf8a47c2e229b01b1ea46d5e764d9b59fc171ab70e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.37",
-          "buildVersion": "100042",
-          "date": "2026-12-03T17:36:51Z",
-          "localizedDescription": "Added:\n• Persistent offline project, processed drawing/revision and task metadata snapshots; visited task activity and markups cached.\n• Download all listed drawing revisions and core tasks from Offline project storage; cancel or remove downloaded data without deleting pending originals.\n• Offline local task photo capture, with existing v36 upload recovery after reconnect. Live verification remains network-only.\nLimitations: 2 GiB per account, protected atomic snapshots (not SQLite yet), attachment files/vector originals not bulk cached, offline remote edits not supported. Native/device validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.37-b100042/AstraIOS-unsigned.ipa",
-          "size": 2817398,
-          "sha256": "85128f9e5cd0eba0b0430c2ed20aeb753b9b6599c1eb5dcae7305c97718c624c",
           "minOSVersion": "17.0"
         }
       ],

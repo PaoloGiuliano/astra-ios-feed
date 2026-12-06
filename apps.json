@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.67",
-      "versionDate": "2026-12-06T17:42:54Z",
-      "versionDescription": "Offline optimization phase 1:\n• Balanced offline photos (2048 px regular / 4096×2048 panoramas max), Compact, High and Original global settings. Existing verified originals migrate locally; higher quality requires server original. Pending upload originals and Fieldwire untouched. Online viewing requests full available original.\n• Persistent download checkpoints per enabled project. Resume saved catalogues, histories, media and revision work after interruption; show discovered totals, completed items, actual cache size and last checkpoint. Progress represents known work items, not transfer bytes/time. Storage breakdown per project. Drawing resolution unchanged. Native/device validation pending.\n• Current file received bytes/expected bytes when provided, separate from persistent project counts. Resume interrupted projects first; preserve recent completion schedule. Recover superseded cache files after a successful replacement.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.67-b100078/AstraIOS-unsigned.ipa",
-      "size": 5196027,
-      "sha256": "f85d3ad4398f65bcad2ad58db794cc8cb0b90c5f36efeebf4d7f463df0c29ce1",
+      "version": "0.0.68",
+      "versionDate": "2026-12-06T20:14:12Z",
+      "versionDescription": "API reliability: shared Fieldwire rate controller, adaptive endpoint pacing for offline reads, server-directed cooldowns persisted across restart, automatic safe offline GET recovery, foreground requests bypass normal offline pacing but honor hard limits. Sync & offline shows request counts, last rate-limited route and countdown. Signed media transfers unchanged. No automatic write replay. Native/device and live API validation pending.\n• Per-project offline progress bars, storage and coverage statistics, persistent Pause/Stop/Resume/Start and Prioritize controls. Prioritize interrupts another project's pass safely; one foreground downloader at a time, no cache deletion. Project list shows status and progress; Sync & offline gives controls and detailed counts.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.68-b100079/AstraIOS-unsigned.ipa",
+      "size": 5258992,
+      "sha256": "7c30345cecb47667930d7cea08d8e3f64a2c1fa2c3f2885a66a7689695537039",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.68",
+          "buildVersion": "100079",
+          "date": "2026-12-06T20:14:12Z",
+          "localizedDescription": "API reliability: shared Fieldwire rate controller, adaptive endpoint pacing for offline reads, server-directed cooldowns persisted across restart, automatic safe offline GET recovery, foreground requests bypass normal offline pacing but honor hard limits. Sync & offline shows request counts, last rate-limited route and countdown. Signed media transfers unchanged. No automatic write replay. Native/device and live API validation pending.\n• Per-project offline progress bars, storage and coverage statistics, persistent Pause/Stop/Resume/Start and Prioritize controls. Prioritize interrupts another project's pass safely; one foreground downloader at a time, no cache deletion. Project list shows status and progress; Sync & offline gives controls and detailed counts.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.68-b100079/AstraIOS-unsigned.ipa",
+          "size": 5258992,
+          "sha256": "7c30345cecb47667930d7cea08d8e3f64a2c1fa2c3f2885a66a7689695537039",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.67",
           "buildVersion": "100078",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.40-b100046/AstraIOS-unsigned.ipa",
           "size": 3074193,
           "sha256": "dfe41ac81661896e4428423fc67d6fcc482a05de6aaffa67f314eae41fa232fe",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.39",
-          "buildVersion": "100045",
-          "date": "2026-12-03T22:45:56Z",
-          "localizedDescription": "Added:\n• Settings → Astra Test Lab: run 100, 1,000 or 10,000 simulations on device, replay seed, cancel and share JSON. Existing CI gate preserved.\n• Live test lab in disposable test tasks: one labeled synthetic JPEG per explicit confirmation, controlled lost confirmations, durable resume, exact remote original SHA-256 before cleanup, export audit.\nLimitations: test-only live checksum verification, no bulk writes/remote deletion; camera/device termination and real Fieldwire behavior still require validation. Native build and live test pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.39-b100045/AstraIOS-unsigned.ipa",
-          "size": 2993002,
-          "sha256": "75a19de2949318a2457d1b2043e86dc0591deb0a44177403a4c45147cd0689cc",
           "minOSVersion": "17.0"
         }
       ],

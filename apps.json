@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.68",
-      "versionDate": "2026-12-06T20:14:12Z",
-      "versionDescription": "API reliability: shared Fieldwire rate controller, adaptive endpoint pacing for offline reads, server-directed cooldowns persisted across restart, automatic safe offline GET recovery, foreground requests bypass normal offline pacing but honor hard limits. Sync & offline shows request counts, last rate-limited route and countdown. Signed media transfers unchanged. No automatic write replay. Native/device and live API validation pending.\n• Per-project offline progress bars, storage and coverage statistics, persistent Pause/Stop/Resume/Start and Prioritize controls. Prioritize interrupts another project's pass safely; one foreground downloader at a time, no cache deletion. Project list shows status and progress; Sync & offline gives controls and detailed counts.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.68-b100079/AstraIOS-unsigned.ipa",
-      "size": 5258992,
-      "sha256": "7c30345cecb47667930d7cea08d8e3f64a2c1fa2c3f2885a66a7689695537039",
+      "version": "0.0.69",
+      "versionDate": "2026-12-07T13:08:57Z",
+      "versionDescription": "Offline controls simplified: Download now / Resume now / Check now switch the active project; Add to queue, Pause and Stop in the more menu. Active download Pause and Stop retained. Existing cache and checkpoints preserved. Native device validation pending.\n• Bulk attachment catalogue (up to 1,000 records/page, linked records only), shared credential-free chunked network session, four bounded concurrent attachment jobs, serial oversized-file fallback (unknown sizes use a bounded attempt first), independent image processing, per-attachment task linkage and original sharing within a pass, per-item checkpoint recovery and aggregate measured download throughput. Individual detail lookup fallback for missing/expired URLs. Native/live validation pending. Incremental and task-history optimization remain separate.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.69-b100080/AstraIOS-unsigned.ipa",
+      "size": 5325848,
+      "sha256": "8c428f98c3a4c8f0338e50b54f487d223bf26584c2d89c9a54bb00b5b439b894",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.69",
+          "buildVersion": "100080",
+          "date": "2026-12-07T13:08:57Z",
+          "localizedDescription": "Offline controls simplified: Download now / Resume now / Check now switch the active project; Add to queue, Pause and Stop in the more menu. Active download Pause and Stop retained. Existing cache and checkpoints preserved. Native device validation pending.\n• Bulk attachment catalogue (up to 1,000 records/page, linked records only), shared credential-free chunked network session, four bounded concurrent attachment jobs, serial oversized-file fallback (unknown sizes use a bounded attempt first), independent image processing, per-attachment task linkage and original sharing within a pass, per-item checkpoint recovery and aggregate measured download throughput. Individual detail lookup fallback for missing/expired URLs. Native/live validation pending. Incremental and task-history optimization remain separate.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.69-b100080/AstraIOS-unsigned.ipa",
+          "size": 5325848,
+          "sha256": "8c428f98c3a4c8f0338e50b54f487d223bf26584c2d89c9a54bb00b5b439b894",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.68",
           "buildVersion": "100079",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.41-b100047/AstraIOS-unsigned.ipa",
           "size": 3139490,
           "sha256": "b4f44e239088926dbffcbc2e729d1d5001f344b5b21b6eb0bb2fcd341dbb263b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.40",
-          "buildVersion": "100046",
-          "date": "2026-12-03T23:18:51Z",
-          "localizedDescription": "Added:\n• Local-first task creation from project list or cached drawing pin, including initial status, priority, assignee, category and due date.\n• Open saved tasks immediately and capture 360° photos; durable fixed-ID task creation sync precedes dependent photos.\n• Pending and paused indicators, explicit resume with same ID, separate recovery journal survives offline cache removal.\nLimitations: existing task edits/comments/pin moves remain online-only; native build and live verification pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.40-b100046/AstraIOS-unsigned.ipa",
-          "size": 3074193,
-          "sha256": "dfe41ac81661896e4428423fc67d6fcc482a05de6aaffa67f314eae41fa232fe",
           "minOSVersion": "17.0"
         }
       ],

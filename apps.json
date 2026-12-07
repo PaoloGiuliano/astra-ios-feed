@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.69",
-      "versionDate": "2026-12-07T13:08:57Z",
-      "versionDescription": "Offline controls simplified: Download now / Resume now / Check now switch the active project; Add to queue, Pause and Stop in the more menu. Active download Pause and Stop retained. Existing cache and checkpoints preserved. Native device validation pending.\n• Bulk attachment catalogue (up to 1,000 records/page, linked records only), shared credential-free chunked network session, four bounded concurrent attachment jobs, serial oversized-file fallback (unknown sizes use a bounded attempt first), independent image processing, per-attachment task linkage and original sharing within a pass, per-item checkpoint recovery and aggregate measured download throughput. Individual detail lookup fallback for missing/expired URLs. Native/live validation pending. Incremental and task-history optimization remain separate.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.69-b100080/AstraIOS-unsigned.ipa",
-      "size": 5325848,
-      "sha256": "8c428f98c3a4c8f0338e50b54f487d223bf26584c2d89c9a54bb00b5b439b894",
+      "version": "0.0.70",
+      "versionDate": "2026-12-07T15:05:55Z",
+      "versionDescription": "Bulk project task and activity catalogues (1,000 records per page), preserved verified histories, task-scoped confirmation of absent histories, attachment transfers before remaining task detail/drawing checks, checkpoint expiration measured from last verified progress, six-hour automatic full refresh interval with manual Check now. Existing v69 parallel transfers retained. Native compilation and live validation pending.\n• Fix contract test duplicate variable. New task creation remains available during unrelated uploads/sync because it saves a new local journal; existing remote write serialization and authorization unchanged. Explicit unavailable choices still block creation with a visible explanation.\n• Central unsynced-photo recovery from Sync & offline and Settings: exact pending photo, local preview, capture time, project/task destination, saved stage, current-session failure reason, original-project navigation and individual verified retry. No retargeting or deletion.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.70-b100082/AstraIOS-unsigned.ipa",
+      "size": 5414338,
+      "sha256": "fb0901a3813b2fee45866ea7fe435d3db9828e5574ce5893de90f87c65b0328f",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.70",
+          "buildVersion": "100082",
+          "date": "2026-12-07T15:05:55Z",
+          "localizedDescription": "Bulk project task and activity catalogues (1,000 records per page), preserved verified histories, task-scoped confirmation of absent histories, attachment transfers before remaining task detail/drawing checks, checkpoint expiration measured from last verified progress, six-hour automatic full refresh interval with manual Check now. Existing v69 parallel transfers retained. Native compilation and live validation pending.\n• Fix contract test duplicate variable. New task creation remains available during unrelated uploads/sync because it saves a new local journal; existing remote write serialization and authorization unchanged. Explicit unavailable choices still block creation with a visible explanation.\n• Central unsynced-photo recovery from Sync & offline and Settings: exact pending photo, local preview, capture time, project/task destination, saved stage, current-session failure reason, original-project navigation and individual verified retry. No retargeting or deletion.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.70-b100082/AstraIOS-unsigned.ipa",
+          "size": 5414338,
+          "sha256": "fb0901a3813b2fee45866ea7fe435d3db9828e5574ce5893de90f87c65b0328f",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.69",
           "buildVersion": "100080",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.42-b100048/AstraIOS-unsigned.ipa",
           "size": 3178340,
           "sha256": "b7cf2b67aca0b5b8c4c5b55cc1c1c532eb482f933f18d076eb089807359c348a",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.41",
-          "buildVersion": "100047",
-          "date": "2026-12-04T00:15:36Z",
-          "localizedDescription": "Added:\n• Offline task attribute edits and comments with immediate local previews and durable recovery.\n• Live comparison of touched fields before applying an edit; pause conflicting changes, review, retry or stop locally.\n• Stable comment IDs and readback reconciliation; comments on new offline tasks wait for confirmed creation.\nLimitations: one pending attribute edit per task; edits to unconfirmed new tasks and offline pin moves not included. Native build and live validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.41-b100047/AstraIOS-unsigned.ipa",
-          "size": 3139490,
-          "sha256": "b4f44e239088926dbffcbc2e729d1d5001f344b5b21b6eb0bb2fcd341dbb263b",
           "minOSVersion": "17.0"
         }
       ],

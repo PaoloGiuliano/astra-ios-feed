@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.72",
-      "versionDate": "2026-12-07T16:55:53Z",
-      "versionDescription": "First measured performance optimization: background storage accounting and attachment verification, read-only cache paths, batched coverage saves, throttled attachment progress, and compact diagnostic timeline. Payloads/receipts remain atomic; phase boundaries and completion force snapshots, and ordinary cancellation flushes only to the original valid scope. Forced termination may revalidate the most recent batch. Native build and device measurements pending.\n• Bulk offline downloads default to unmetered Wi-Fi/Ethernet; explicit cellular opt-in. Normal photo previews reuse verified offline-quality copies; original quality remains an explicit action. Interactive sheet caching writes verified revision receipts. Added cache reuse/miss and discarded transfer accounting. Existing raw legacy drawings may need one verified fetch; no historical cellular attribution.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.72-b100085/AstraIOS-unsigned.ipa",
-      "size": 5530653,
-      "sha256": "22067d4772e58c7298c0b46ddab9e409e07bc1669b3541ecf8913037f071524e",
+      "version": "0.0.73",
+      "versionDate": "2026-12-07T19:29:27Z",
+      "versionDescription": "Interactive responsiveness: isolated offline progress, short-lived UI snapshot reuse, verified attachment fast path, comment eligibility checked outside typing loop, background regular photo rendering after atomic original save, tab/input/render diagnostics. Identical cacheable display reads now share one in-flight request. Incremental inventory resume and asynchronous original journal commits remain future work. Native verification pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.73-b100087/AstraIOS-unsigned.ipa",
+      "size": 5594171,
+      "sha256": "24d4c0b1a11058ec5fab665cd4e0e5bd759c8dc22b4a14e22208064aa1c706e6",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.73",
+          "buildVersion": "100087",
+          "date": "2026-12-07T19:29:27Z",
+          "localizedDescription": "Interactive responsiveness: isolated offline progress, short-lived UI snapshot reuse, verified attachment fast path, comment eligibility checked outside typing loop, background regular photo rendering after atomic original save, tab/input/render diagnostics. Identical cacheable display reads now share one in-flight request. Incremental inventory resume and asynchronous original journal commits remain future work. Native verification pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.73-b100087/AstraIOS-unsigned.ipa",
+          "size": 5594171,
+          "sha256": "24d4c0b1a11058ec5fab665cd4e0e5bd759c8dc22b4a14e22208064aa1c706e6",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.72",
           "buildVersion": "100085",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.46-b100053/AstraIOS-unsigned.ipa",
           "size": 3497557,
           "sha256": "ef7487a3516928b0b03107dc782a8d1434f3ac0f90ec27f1a6e690f675dbda55",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.44",
-          "buildVersion": "100051",
-          "date": "2026-12-04T01:31:22Z",
-          "localizedDescription": "Added:\n• Cached drawings/revisions/tasks/activity/pins/markups appear before server refresh; retained content while refreshing.\n• 30-second UI-only reuse of project attribute directories; manual refresh bypasses it.\n• Fewer redundant synchronization status updates. Existing write and photo verification logic preserved.\nLimitations: still uses full authoritative server lists; no unverified incremental API cursor semantics. Native build and real-world timing pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.44-b100051/AstraIOS-unsigned.ipa",
-          "size": 3238240,
-          "sha256": "854cdd5b07fb500ad40922c9dc6e4485220041dbc4e61522b693cb414992e9a4",
           "minOSVersion": "17.0"
         }
       ],

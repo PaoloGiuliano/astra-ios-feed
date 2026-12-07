@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.71",
-      "versionDate": "2026-12-07T15:53:31Z",
-      "versionDescription": "Opt-in on-device performance diagnostics and partial JSON exports without stopping downloads. Main-queue latency, CPU/memory, API and transfer timings, offline counts and phases, storage/checkpoint and image processing costs, camera/pin/task activity. Bounded recent-event ring and whole-session aggregates, rolling local snapshot, no production content or identifiers. Diagnostic instrumentation only; performance tuning follows measured evidence. Native/device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.71-b100083/AstraIOS-unsigned.ipa",
-      "size": 5568612,
-      "sha256": "76c1a6584b7483eb3b64eb1aab9d3478e18d30b701638e7ba869b621c0e41e38",
+      "version": "0.0.72",
+      "versionDate": "2026-12-07T16:36:34Z",
+      "versionDescription": "First measured performance optimization: background storage accounting and attachment verification, read-only cache paths, batched coverage saves, throttled attachment progress, and compact diagnostic timeline. Payloads/receipts remain atomic; phase boundaries and completion force snapshots, and ordinary cancellation flushes only to the original valid scope. Forced termination may revalidate the most recent batch. Native build and device measurements pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.72-b100084/AstraIOS-unsigned.ipa",
+      "size": 5519220,
+      "sha256": "921ed2736981cdcb6fff1092e69f7d732165d4ab912a9539d933dc3798e5d13f",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.72",
+          "buildVersion": "100084",
+          "date": "2026-12-07T16:36:34Z",
+          "localizedDescription": "First measured performance optimization: background storage accounting and attachment verification, read-only cache paths, batched coverage saves, throttled attachment progress, and compact diagnostic timeline. Payloads/receipts remain atomic; phase boundaries and completion force snapshots, and ordinary cancellation flushes only to the original valid scope. Forced termination may revalidate the most recent batch. Native build and device measurements pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.72-b100084/AstraIOS-unsigned.ipa",
+          "size": 5519220,
+          "sha256": "921ed2736981cdcb6fff1092e69f7d732165d4ab912a9539d933dc3798e5d13f",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.71",
           "buildVersion": "100083",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.44-b100051/AstraIOS-unsigned.ipa",
           "size": 3238240,
           "sha256": "854cdd5b07fb500ad40922c9dc6e4485220041dbc4e61522b693cb414992e9a4",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.43",
-          "buildVersion": "100050",
-          "date": "2026-12-04T01:14:38Z",
-          "localizedDescription": "Fixed:\n• High-resolution drawing zoom offline: original PDFs are cached after successful alignment, then rendered locally without internet.\n• Offline storage → Include high-resolution PDFs when downloading a project. Shows high-resolution and raster-only counts.\n• Reuse previously cached originals online to avoid repeat downloads.\nLimitations: some drawings have no accessible/aligned PDF; raster fallback remains. Existing v42 caches require opening drawings online or downloading again. Native build/device validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.43-b100050/AstraIOS-unsigned.ipa",
-          "size": 3199870,
-          "sha256": "c6ff762cd6581bcec2dc3e8759369bbe75dce496817f55db1e82d203c0c701fc",
           "minOSVersion": "17.0"
         }
       ],

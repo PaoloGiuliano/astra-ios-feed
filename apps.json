@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.73",
-      "versionDate": "2026-12-07T19:29:27Z",
-      "versionDescription": "Interactive responsiveness: isolated offline progress, short-lived UI snapshot reuse, verified attachment fast path, comment eligibility checked outside typing loop, background regular photo rendering after atomic original save, tab/input/render diagnostics. Identical cacheable display reads now share one in-flight request. Incremental inventory resume and asynchronous original journal commits remain future work. Native verification pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.73-b100087/AstraIOS-unsigned.ipa",
-      "size": 5594171,
-      "sha256": "24d4c0b1a11058ec5fab665cd4e0e5bd759c8dc22b4a14e22208064aa1c706e6",
+      "version": "0.0.75",
+      "versionDate": "2026-12-08T12:19:24Z",
+      "versionDescription": "Bandwidth-focused source selection: use verified Fieldwire processed photo renditions for Compact/Balanced where suitable; regular photos may be 1200px, panoramas retain chosen resolution and aspect ratio. High/Original and documents keep original source path. Existing caches preserved. Record processed/original/rejected source bytes. Native and live device verification pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.75-b100089/AstraIOS-unsigned.ipa",
+      "size": 5619152,
+      "sha256": "0b23451a0c5359872bdd603163c77d3215f418425f201d59d77e408829373775",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.75",
+          "buildVersion": "100089",
+          "date": "2026-12-08T12:19:24Z",
+          "localizedDescription": "Bandwidth-focused source selection: use verified Fieldwire processed photo renditions for Compact/Balanced where suitable; regular photos may be 1200px, panoramas retain chosen resolution and aspect ratio. High/Original and documents keep original source path. Existing caches preserved. Record processed/original/rejected source bytes. Native and live device verification pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.75-b100089/AstraIOS-unsigned.ipa",
+          "size": 5619152,
+          "sha256": "0b23451a0c5359872bdd603163c77d3215f418425f201d59d77e408829373775",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.73",
           "buildVersion": "100087",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.47-b100054/AstraIOS-unsigned.ipa",
           "size": 3529129,
           "sha256": "e2411d6f2d47de3e5f1a576d89b8e4b201891d69fe7f72f231985b2fb381db6b",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.46",
-          "buildVersion": "100053",
-          "date": "2026-12-04T02:10:15Z",
-          "localizedDescription": "Added:\n• iPhone camera for regular task photos: continuous shutter, flash, captured count, thumbnail strip, review/remove, and single Submit button.\n• Drafts survive closing the camera or app, never upload until submitted, and sync automatically after reconnection.\n• Standard Fieldwire photo type and regular-photo previews, alongside existing Ricoh 360° capture.\n• Mixed-format stress tests and draft authorization checks.\nLimitations: existing queue capacity and device storage apply; submission can partially promote if disk writes fail, remaining drafts can be submitted again. Native build, device camera and real regular-photo API checks pending.\nHotfix: item-bound camera presentation avoids an empty full-screen cover; visible startup/access errors, timeout and restart control.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.46-b100053/AstraIOS-unsigned.ipa",
-          "size": 3497557,
-          "sha256": "ef7487a3516928b0b03107dc782a8d1434f3ac0f90ec27f1a6e690f675dbda55",
           "minOSVersion": "17.0"
         }
       ],

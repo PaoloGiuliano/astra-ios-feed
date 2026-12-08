@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.76",
-      "versionDate": "2026-12-08T12:30:14Z",
-      "versionDescription": "Fieldwork mode default: complete task metadata/history, current drawings and thumbnail-only photos; nonphoto attachments metadata-only. Safely migrate existing photo caches and preserve unsynced work; no original download fallback. Extended and Full modes, online previews on demand with bounded memory cache. Reclaim known historical sheet and supplemental PDF cache after current sheets are verified, protecting local/pending markup revisions; unknown legacy files retained; 500 MB is a target, not a hard limit. Native validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.76-b100090/AstraIOS-unsigned.ipa",
-      "size": 5750431,
-      "sha256": "c8daa3da421c9d63a1980a8b25eedb9eb461b3e3ee077ca40a229fea08afba25",
+      "version": "0.0.79",
+      "versionDate": "2026-12-08T17:51:20Z",
+      "versionDescription": "Audited incremental checks: safer bulk inventory and deletion handling, scoped history fallback, reduced cache writes and batched preview checks, persistent explicit full verification, distinct last completed and integrity-check dates. Native validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.79-b100093/AstraIOS-unsigned.ipa",
+      "size": 5906004,
+      "sha256": "ab9782814d29a3823575aad6805eef180bd8c168b124cbb51af23e352c9190a6",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.79",
+          "buildVersion": "100093",
+          "date": "2026-12-08T17:51:20Z",
+          "localizedDescription": "Audited incremental checks: safer bulk inventory and deletion handling, scoped history fallback, reduced cache writes and batched preview checks, persistent explicit full verification, distinct last completed and integrity-check dates. Native validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.79-b100093/AstraIOS-unsigned.ipa",
+          "size": 5906004,
+          "sha256": "ab9782814d29a3823575aad6805eef180bd8c168b124cbb51af23e352c9190a6",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.76",
           "buildVersion": "100090",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.49-b100056/AstraIOS-unsigned.ipa",
           "size": 3540047,
           "sha256": "e9e55cf3c33b7936638a90bfa1fe80e5b802c4a34e85b635f99178632a676d84",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.48",
-          "buildVersion": "100055",
-          "date": "2026-12-04T03:06:52Z",
-          "localizedDescription": "Added:\n• Tap-to-focus and exposure with a yellow focus indicator.\n• Three-state lighting control: flash off → flash on → continuous flashlight → off. Torch remains on between captures; shuts off when camera stops or closes.\n• Preserve zoom, centered shutter and batch submission. Native/device testing pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.48-b100055/AstraIOS-unsigned.ipa",
-          "size": 3543578,
-          "sha256": "9af263ab6b93900572496aab43655958aaaa5d707271f53ce4ae2ed70d6e1abb",
           "minOSVersion": "17.0"
         }
       ],

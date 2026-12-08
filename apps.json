@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.79",
-      "versionDate": "2026-12-08T17:51:20Z",
-      "versionDescription": "Audited incremental checks: safer bulk inventory and deletion handling, scoped history fallback, reduced cache writes and batched preview checks, persistent explicit full verification, distinct last completed and integrity-check dates. Native validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.79-b100093/AstraIOS-unsigned.ipa",
-      "size": 5906004,
-      "sha256": "ab9782814d29a3823575aad6805eef180bd8c168b124cbb51af23e352c9190a6",
+      "version": "0.0.80",
+      "versionDate": "2026-12-08T19:59:09Z",
+      "versionDescription": "Unified edge-to-edge sync indicator, actual queue item/verified percent, appearance settings and combined details. Native anchored multiline comment composer with integrated send arrow. v79 offline checking retained. Native validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.80-b100095/AstraIOS-unsigned.ipa",
+      "size": 5969992,
+      "sha256": "703b3625b4ce4306ba364bb7b0f1c26c048af868691c19d89f275f556360d2d7",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.80",
+          "buildVersion": "100095",
+          "date": "2026-12-08T19:59:09Z",
+          "localizedDescription": "Unified edge-to-edge sync indicator, actual queue item/verified percent, appearance settings and combined details. Native anchored multiline comment composer with integrated send arrow. v79 offline checking retained. Native validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.80-b100095/AstraIOS-unsigned.ipa",
+          "size": 5969992,
+          "sha256": "703b3625b4ce4306ba364bb7b0f1c26c048af868691c19d89f275f556360d2d7",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.79",
           "buildVersion": "100093",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.50-b100059/AstraIOS-unsigned.ipa",
           "size": 3640633,
           "sha256": "d063407067b6fdbc37ef3fb236401cbf76eb9642802d154e1b101c7ac9149e2c",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.49",
-          "buildVersion": "100056",
-          "date": "2026-12-04T16:24:05Z",
-          "localizedDescription": "Fixed:\n• More responsive tap-to-focus: immediate yellow focus box with a brief inward animation, visible hold and fade; repeated taps update the position and restart the hold.\n• Tap and pinch handled on the same native camera preview to avoid gesture conflicts.\n• Flashlight behavior unchanged.\nNative build and on-device gesture validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.49-b100056/AstraIOS-unsigned.ipa",
-          "size": 3540047,
-          "sha256": "e9e55cf3c33b7936638a90bfa1fe80e5b802c4a34e85b635f99178632a676d84",
           "minOSVersion": "17.0"
         }
       ],

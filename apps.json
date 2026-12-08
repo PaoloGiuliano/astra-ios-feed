@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.75",
-      "versionDate": "2026-12-08T12:19:24Z",
-      "versionDescription": "Bandwidth-focused source selection: use verified Fieldwire processed photo renditions for Compact/Balanced where suitable; regular photos may be 1200px, panoramas retain chosen resolution and aspect ratio. High/Original and documents keep original source path. Existing caches preserved. Record processed/original/rejected source bytes. Native and live device verification pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.75-b100089/AstraIOS-unsigned.ipa",
-      "size": 5619152,
-      "sha256": "0b23451a0c5359872bdd603163c77d3215f418425f201d59d77e408829373775",
+      "version": "0.0.76",
+      "versionDate": "2026-12-08T12:30:14Z",
+      "versionDescription": "Fieldwork mode default: complete task metadata/history, current drawings and thumbnail-only photos; nonphoto attachments metadata-only. Safely migrate existing photo caches and preserve unsynced work; no original download fallback. Extended and Full modes, online previews on demand with bounded memory cache. Reclaim known historical sheet and supplemental PDF cache after current sheets are verified, protecting local/pending markup revisions; unknown legacy files retained; 500 MB is a target, not a hard limit. Native validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.76-b100090/AstraIOS-unsigned.ipa",
+      "size": 5750431,
+      "sha256": "c8daa3da421c9d63a1980a8b25eedb9eb461b3e3ee077ca40a229fea08afba25",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.76",
+          "buildVersion": "100090",
+          "date": "2026-12-08T12:30:14Z",
+          "localizedDescription": "Fieldwork mode default: complete task metadata/history, current drawings and thumbnail-only photos; nonphoto attachments metadata-only. Safely migrate existing photo caches and preserve unsynced work; no original download fallback. Extended and Full modes, online previews on demand with bounded memory cache. Reclaim known historical sheet and supplemental PDF cache after current sheets are verified, protecting local/pending markup revisions; unknown legacy files retained; 500 MB is a target, not a hard limit. Native validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.76-b100090/AstraIOS-unsigned.ipa",
+          "size": 5750431,
+          "sha256": "c8daa3da421c9d63a1980a8b25eedb9eb461b3e3ee077ca40a229fea08afba25",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.75",
           "buildVersion": "100089",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.48-b100055/AstraIOS-unsigned.ipa",
           "size": 3543578,
           "sha256": "9af263ab6b93900572496aab43655958aaaa5d707271f53ce4ae2ed70d6e1abb",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.47",
-          "buildVersion": "100054",
-          "date": "2026-12-04T02:38:29Z",
-          "localizedDescription": "Improved:\n• Shutter centred for one-handed capture; Submit remains separate on the right.\n• Device-aware rear multi-lens zoom presets (0.5×, 1×, 2×, telephoto where available), continuous pinch and fine zoom slider.\n• Start at normal 1×; actual capture-device zoom, not preview-only scaling.\nNative build and physical lens switching tests pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.47-b100054/AstraIOS-unsigned.ipa",
-          "size": 3529129,
-          "sha256": "e2411d6f2d47de3e5f1a576d89b8e4b201891d69fe7f72f231985b2fb381db6b",
           "minOSVersion": "17.0"
         }
       ],

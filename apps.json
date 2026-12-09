@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.82",
-      "versionDate": "2026-12-09T15:51:02Z",
-      "versionDescription": "Regular iPhone task camera: redesigned compact Submit control; allow up to three independent still-photo captures in flight, associate results with unique capture IDs, preserve shutter order when callbacks finish out of order, and retain failed saves for ordered retry. Background thumbnail decoding with bounded preparation queue. Native build and rapid-burst device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.82-b100098/AstraIOS-unsigned.ipa",
-      "size": 6002312,
-      "sha256": "1b2ea81a109e1fa8c3cd7ddceedcdf791e3618ca92159b7c1239730fefdd2e22",
+      "version": "0.0.83",
+      "versionDate": "2026-12-09T19:29:09Z",
+      "versionDescription": "Task camera: restore v0.0.81 UI and original Submit button; remove per-photo buffer spinner and single-capture shutter lockout. Up to three independent still-photo requests in flight with unique callback IDs and shutter-order preservation. Background thumbnail decoding remains bounded. Native build and rapid-burst device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.83-b100099/AstraIOS-unsigned.ipa",
+      "size": 5993943,
+      "sha256": "817cdd11526e50a17dc916016451435117a713442ec9494bcd9af6a310f055f8",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.83",
+          "buildVersion": "100099",
+          "date": "2026-12-09T19:29:09Z",
+          "localizedDescription": "Task camera: restore v0.0.81 UI and original Submit button; remove per-photo buffer spinner and single-capture shutter lockout. Up to three independent still-photo requests in flight with unique callback IDs and shutter-order preservation. Background thumbnail decoding remains bounded. Native build and rapid-burst device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.83-b100099/AstraIOS-unsigned.ipa",
+          "size": 5993943,
+          "sha256": "817cdd11526e50a17dc916016451435117a713442ec9494bcd9af6a310f055f8",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.82",
           "buildVersion": "100098",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.54-b100063/AstraIOS-unsigned.ipa",
           "size": 4019655,
           "sha256": "6914fc1f0cc1ebab1b6496f1e3ab9a80a3970f5e961399df205eeace8ece3a47",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.53",
-          "buildVersion": "100062",
-          "date": "2026-12-05T04:37:05Z",
-          "localizedDescription": "Drawing navigation batch 1:\n• Previous/next drawing, back/forward history and direct revision picker.\n• Open-sheet tabs (up to 12) with saved positions and full-screen mode.\n• Raster and registered-vector minimap, named saved locations, and find/previous/next visible task pin.\n• Explicit revision selection when ambiguous; local account/project preferences; no Fieldwire writes.\nNative build and device validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.53-b100062/AstraIOS-unsigned.ipa",
-          "size": 3821358,
-          "sha256": "23746e66e7f4c9fd376eb8eeda58f0b21ad6f673ea0d9127c46d34c82d726087",
           "minOSVersion": "17.0"
         }
       ],

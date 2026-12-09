@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.81",
-      "versionDate": "2026-12-08T20:20:25Z",
-      "versionDescription": "Refined sync indicator below screen navigation headers, 1.5-point softer line and smaller secondary text; stable transparent idle slot, preserved appearance settings and tap details. Native composer and offline engine unchanged.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.81-b100096/AstraIOS-unsigned.ipa",
-      "size": 5985919,
-      "sha256": "7fdb0e41d9f7a44d2f594ed9347621b2291ce344b64bc2a184b2c0def7692dde",
+      "version": "0.0.82",
+      "versionDate": "2026-12-09T15:51:02Z",
+      "versionDescription": "Regular iPhone task camera: redesigned compact Submit control; allow up to three independent still-photo captures in flight, associate results with unique capture IDs, preserve shutter order when callbacks finish out of order, and retain failed saves for ordered retry. Background thumbnail decoding with bounded preparation queue. Native build and rapid-burst device validation pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.82-b100098/AstraIOS-unsigned.ipa",
+      "size": 6002312,
+      "sha256": "1b2ea81a109e1fa8c3cd7ddceedcdf791e3618ca92159b7c1239730fefdd2e22",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.82",
+          "buildVersion": "100098",
+          "date": "2026-12-09T15:51:02Z",
+          "localizedDescription": "Regular iPhone task camera: redesigned compact Submit control; allow up to three independent still-photo captures in flight, associate results with unique capture IDs, preserve shutter order when callbacks finish out of order, and retain failed saves for ordered retry. Background thumbnail decoding with bounded preparation queue. Native build and rapid-burst device validation pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.82-b100098/AstraIOS-unsigned.ipa",
+          "size": 6002312,
+          "sha256": "1b2ea81a109e1fa8c3cd7ddceedcdf791e3618ca92159b7c1239730fefdd2e22",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.81",
           "buildVersion": "100096",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.53-b100062/AstraIOS-unsigned.ipa",
           "size": 3821358,
           "sha256": "23746e66e7f4c9fd376eb8eeda58f0b21ad6f673ea0d9127c46d34c82d726087",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.52",
-          "buildVersion": "100061",
-          "date": "2026-12-05T00:47:56Z",
-          "localizedDescription": "Added (combined v51–v52):\n• Remember exact revision zoom and viewing position; Fit resets remembered view. Registered PDF/raster share the same coordinate system; native PDF uses PDFKit region restoration.\n• Star favourites and see recently viewed drawings in the main drawing list and quick switcher; search all groups by name or description.\n• Local account/project-scoped preferences; session-only without saved credentials. No Fieldwire changes.\nNative build and device validation pending.\nCompile hotfix: independently type-check drawing viewer layout, loading and presentation groups; extract typed raster callbacks.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.52-b100061/AstraIOS-unsigned.ipa",
-          "size": 3709644,
-          "sha256": "43d437a2000ca01ceb7194f788886df02f087e3b406d768d0d0157b178b711ba",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.87",
-      "versionDate": "2026-12-15T17:36:17Z",
-      "versionDescription": "Added:\n• Personal saved drawing areas: drag rectangular boundaries, name, reopen, redraw/rename, favourite or delete without duplicating tasks or drawing files.\n• Isolated area display with optional adjustable faded surroundings; original task and markup coordinates, task pin styles, temporary rotation and offline navigation retained.\n• Project-wide Areas tab and drawing-row shortcuts, area task counts and separate saved area viewport.\n• Exact revision and file digest checks; explicit confirmation for older revisions, no automatic remapping.\nValidation: area geometry and persistence regression cases added; native build and device checks pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.87-b100105/AstraIOS-unsigned.ipa",
-      "size": 6180485,
-      "sha256": "6c85ec389309825bcae5208a5fdcc0d769adbf96908b0c5dfc3e5a30a62709d2",
+      "version": "0.0.88",
+      "versionDate": "2026-12-15T18:31:47Z",
+      "versionDescription": "Changed:\n• Saved area selection remains editable after dragging, with eight corner/edge handles, precision loupe, move selection, and explicit confirmation before naming.\n• Compact drawing viewer header and customizable pinned toolbar (up to five tools); More menu retains secondary tools. Quick faded-context toggle and separate opacity controls.\n• Cleaner nested area rows, aligned task counts, cropped local area previews and revision text outside drawing thumbnails. Existing areas gain previews when opened.\n• No Fieldwire contract or sync changes.\nValidation: selection geometry regression assertions added; native build and device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.88-b100106/AstraIOS-unsigned.ipa",
+      "size": 6254572,
+      "sha256": "314ac8605c695bee5005bf9ad2d39235ea467d4c968c3070e1f3e0ad48c6694e",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.88",
+          "buildVersion": "100106",
+          "date": "2026-12-15T18:31:47Z",
+          "localizedDescription": "Changed:\n• Saved area selection remains editable after dragging, with eight corner/edge handles, precision loupe, move selection, and explicit confirmation before naming.\n• Compact drawing viewer header and customizable pinned toolbar (up to five tools); More menu retains secondary tools. Quick faded-context toggle and separate opacity controls.\n• Cleaner nested area rows, aligned task counts, cropped local area previews and revision text outside drawing thumbnails. Existing areas gain previews when opened.\n• No Fieldwire contract or sync changes.\nValidation: selection geometry regression assertions added; native build and device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.88-b100106/AstraIOS-unsigned.ipa",
+          "size": 6254572,
+          "sha256": "314ac8605c695bee5005bf9ad2d39235ea467d4c968c3070e1f3e0ad48c6694e",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.87",
           "buildVersion": "100105",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.61-b100068/AstraIOS-unsigned.ipa",
           "size": 4586488,
           "sha256": "b337907fd14241ecb7c13dca3d0c5b525aede77a0e92f333e6c2d7e096d5c519",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.59",
-          "buildVersion": "100067",
-          "date": "2026-12-05T16:59:45Z",
-          "localizedDescription": "UX iteration 1 — fewer taps:\n• Drawings and Tasks are direct tabs. Switch projects from their top toolbar; sync/offline status and recovery remain accessible from the cloud icon. Capture, Recovery and Settings remain direct tabs.\n• Tap a drawing with one known revision to open it directly. Multiple revisions require an explicit choice; row ellipsis opens revisions and drawing details. Compact catalogue actions.\n• New task in Tasks toolbar; Photos, 360° and Gallery immediately beneath task title. All existing v56–v58 features retained. No changes to Fieldwire writes, permissions or camera/upload engines. Native build and device validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.59-b100067/AstraIOS-unsigned.ipa",
-          "size": 4412747,
-          "sha256": "06255f94cf900b3a416c62a3a57e855307c7c4f417801570bba454d737523fce",
           "minOSVersion": "17.0"
         }
       ],

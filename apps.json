@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.83",
-      "versionDate": "2026-12-09T19:29:09Z",
-      "versionDescription": "Task camera: restore v0.0.81 UI and original Submit button; remove per-photo buffer spinner and single-capture shutter lockout. Up to three independent still-photo requests in flight with unique callback IDs and shutter-order preservation. Background thumbnail decoding remains bounded. Native build and rapid-burst device validation pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.83-b100099/AstraIOS-unsigned.ipa",
-      "size": 5993943,
-      "sha256": "817cdd11526e50a17dc916016451435117a713442ec9494bcd9af6a310f055f8",
+      "version": "0.0.84",
+      "versionDate": "2026-12-15T01:14:58Z",
+      "versionDescription": "Changed:\n• Compact drawing rows, prominent task counts and context menus.\n• Open newest revision by default; older revisions remain accessible.\n• Persistent task pin styles in Settings and drawing viewer, adaptive markers and screen-distance clustering.\nValidation: native build and device testing pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.84-b100100/AstraIOS-unsigned.ipa",
+      "size": 6017623,
+      "sha256": "980e13a7254a076bf8c63661a77a01ee9d23c2c164cc4804a78c487a92c634dc",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.84",
+          "buildVersion": "100100",
+          "date": "2026-12-15T01:14:58Z",
+          "localizedDescription": "Changed:\n• Compact drawing rows, prominent task counts and context menus.\n• Open newest revision by default; older revisions remain accessible.\n• Persistent task pin styles in Settings and drawing viewer, adaptive markers and screen-distance clustering.\nValidation: native build and device testing pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.84-b100100/AstraIOS-unsigned.ipa",
+          "size": 6017623,
+          "sha256": "980e13a7254a076bf8c63661a77a01ee9d23c2c164cc4804a78c487a92c634dc",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.83",
           "buildVersion": "100099",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.55-b100064/AstraIOS-unsigned.ipa",
           "size": 4149296,
           "sha256": "45aa2e2448087ffdb70c77471f8296d32f3e44ac4215aea56235bf96027aa75e",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.54",
-          "buildVersion": "100063",
-          "date": "2026-12-05T05:05:20Z",
-          "localizedDescription": "Drawing discovery batch 2:\n• Find Task Pin retained; previous/next task pin removed.\n• Fieldwire folders, read-only manual/automatic drawing hyperlinks and optional tappable link markers.\n• On-device drawing text search and detected exact sheet references; project text search scans downloaded revisions and opens exact results.\n• Downloaded drawing thumbnail grid and personal drawing collections.\nNo new Fieldwire writes. Search/preview coverage depends on downloaded data; native PDF scanned text and rotated PDF text are not indexed. Native build and live API validation pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.54-b100063/AstraIOS-unsigned.ipa",
-          "size": 4019655,
-          "sha256": "6914fc1f0cc1ebab1b6496f1e3ab9a80a3970f5e961399df205eeace8ece3a47",
           "minOSVersion": "17.0"
         }
       ],

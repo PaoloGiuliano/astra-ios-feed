@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.84",
-      "versionDate": "2026-12-15T01:14:58Z",
-      "versionDescription": "Changed:\n• Compact drawing rows, prominent task counts and context menus.\n• Open newest revision by default; older revisions remain accessible.\n• Persistent task pin styles in Settings and drawing viewer, adaptive markers and screen-distance clustering.\nValidation: native build and device testing pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.84-b100100/AstraIOS-unsigned.ipa",
-      "size": 6017623,
-      "sha256": "980e13a7254a076bf8c63661a77a01ee9d23c2c164cc4804a78c487a92c634dc",
+      "version": "0.0.85",
+      "versionDate": "2026-12-15T15:30:29Z",
+      "versionDescription": "Changed:\n• Restore classic numbered task pins as default; remove automatic visual clustering.\n• Compact numbered and minimal styles retain a 44-point touch diameter, with nearest-pin hit testing and a task chooser for nearly coincident anchors.\n• Pan beyond all four sheet edges without increasing zoom; keep normal fit and saved viewport behaviour for raster and registered-PDF drawings.\nValidation: new geometry and hit-test regression cases added; native build and device checks pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.85-b100101/AstraIOS-unsigned.ipa",
+      "size": 6012266,
+      "sha256": "fd721ef4c0a4d82eb2d82f700714d26fe7648e89e310d3a762db3e61ff9ebec5",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.85",
+          "buildVersion": "100101",
+          "date": "2026-12-15T15:30:29Z",
+          "localizedDescription": "Changed:\n• Restore classic numbered task pins as default; remove automatic visual clustering.\n• Compact numbered and minimal styles retain a 44-point touch diameter, with nearest-pin hit testing and a task chooser for nearly coincident anchors.\n• Pan beyond all four sheet edges without increasing zoom; keep normal fit and saved viewport behaviour for raster and registered-PDF drawings.\nValidation: new geometry and hit-test regression cases added; native build and device checks pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.85-b100101/AstraIOS-unsigned.ipa",
+          "size": 6012266,
+          "sha256": "fd721ef4c0a4d82eb2d82f700714d26fe7648e89e310d3a762db3e61ff9ebec5",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.84",
           "buildVersion": "100100",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.56-b100065/AstraIOS-unsigned.ipa",
           "size": 4246586,
           "sha256": "e552820b848feab344f238a88045175e589e5fba4ab256989104f312d41642d7",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.55",
-          "buildVersion": "100064",
-          "date": "2026-12-05T14:57:31Z",
-          "localizedDescription": "Drawing/task integration:\n• Open drawing at task pin from task details, select exact revision; focused pin is visible even if filtered.\n• Optional pin clustering at low zoom; tap a group to select a task and zoom to it.\n• Drawing list task counts, open/tracked status counts and per-drawing summary with cached or explicitly checked photo availability.\n• Move an existing task to another drawing with explicit revision/position confirmation; queued, digest/preflight checked and verified before updating lists. Online initiation only.\nNative compilation and live relocation testing pending. Test on a disposable task first.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.55-b100064/AstraIOS-unsigned.ipa",
-          "size": 4149296,
-          "sha256": "45aa2e2448087ffdb70c77471f8296d32f3e44ac4215aea56235bf96027aa75e",
           "minOSVersion": "17.0"
         }
       ],

@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.85",
-      "versionDate": "2026-12-15T15:30:29Z",
-      "versionDescription": "Changed:\n• Restore classic numbered task pins as default; remove automatic visual clustering.\n• Compact numbered and minimal styles retain a 44-point touch diameter, with nearest-pin hit testing and a task chooser for nearly coincident anchors.\n• Pan beyond all four sheet edges without increasing zoom; keep normal fit and saved viewport behaviour for raster and registered-PDF drawings.\nValidation: new geometry and hit-test regression cases added; native build and device checks pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.85-b100101/AstraIOS-unsigned.ipa",
-      "size": 6012266,
-      "sha256": "fd721ef4c0a4d82eb2d82f700714d26fe7648e89e310d3a762db3e61ff9ebec5",
+      "version": "0.0.86",
+      "versionDate": "2026-12-15T16:01:34Z",
+      "versionDescription": "Changed:\n• Reserve an independent sync indicator strip below navigation, outside List/Form scrolling content, to prevent overlap with drawing catalogue controls and other screen elements.\n• Add temporary in-view rotation by 90°, 180°, and reset, with upright task labels and sheet-link controls. Pan, zoom, task positions, markup coordinates, minimap and registered PDF detail remain in canonical sheet coordinates; no Fieldwire rotation or file mutation.\n• Keep existing sync appearance options and v85 pin hit testing and edge navigation.\nValidation: rotation geometry regression cases added; native build and device checks pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.86-b100103/AstraIOS-unsigned.ipa",
+      "size": 6059233,
+      "sha256": "93cc624b91e40871538431f18a284e164ca4b64ae8bb2e6a06f43312961a6ab7",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.86",
+          "buildVersion": "100103",
+          "date": "2026-12-15T16:01:34Z",
+          "localizedDescription": "Changed:\n• Reserve an independent sync indicator strip below navigation, outside List/Form scrolling content, to prevent overlap with drawing catalogue controls and other screen elements.\n• Add temporary in-view rotation by 90°, 180°, and reset, with upright task labels and sheet-link controls. Pan, zoom, task positions, markup coordinates, minimap and registered PDF detail remain in canonical sheet coordinates; no Fieldwire rotation or file mutation.\n• Keep existing sync appearance options and v85 pin hit testing and edge navigation.\nValidation: rotation geometry regression cases added; native build and device checks pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.86-b100103/AstraIOS-unsigned.ipa",
+          "size": 6059233,
+          "sha256": "93cc624b91e40871538431f18a284e164ca4b64ae8bb2e6a06f43312961a6ab7",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.85",
           "buildVersion": "100101",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.57-b100066/AstraIOS-unsigned.ipa",
           "size": 4327801,
           "sha256": "75e4ec531a15e8c62555a397c4910904ef8dc419917c8c12797156a990cdbfa6",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.56",
-          "buildVersion": "100065",
-          "date": "2026-12-05T15:41:09Z",
-          "localizedDescription": "Drawing orientation and revision comparison:\n• Drawing navigation menu > Rotate drawing: read-only inspection with 90° rotations, fit and pinch zoom.\n• Compare revisions: explicitly select another revision of the same sheet; independent side-by-side zoom, opacity overlay and red/blue pixel change highlighting after manual alignment confirmation.\n• Downloaded revisions work offline; overlay/differences require matching aspect ratios and visually confirmed alignment. Rasterized previews, no pins or markups in inspection mode. Original drawing coordinates and Fieldwire data unchanged.\nNative build and device testing pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.56-b100065/AstraIOS-unsigned.ipa",
-          "size": 4246586,
-          "sha256": "e552820b848feab344f238a88045175e589e5fba4ab256989104f312d41642d7",
           "minOSVersion": "17.0"
         }
       ],

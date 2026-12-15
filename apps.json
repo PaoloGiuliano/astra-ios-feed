@@ -17,14 +17,24 @@
       "iconURL": "https://raw.githubusercontent.com/PaoloGiuliano/astra-ios-feed/main/icon.png",
       "tintColor": "#1463B4",
       "category": "utilities",
-      "version": "0.0.90",
-      "versionDate": "2026-12-15T21:39:40Z",
-      "versionDescription": "Added:\n• Permanent Previous/Next drawing buttons beneath placement status, plus full-screen arrows. Existing navigation order and edit guards are preserved.\n• Raster paired-edge wall candidates analyzed once per active revision; tap independent walls, propose rectangular room perimeters, or lasso fully enclosed candidates. Manual path and adjustable endpoints remain available. Explicit confirmation required; after saving, keep category and period ready for next selection.\n• Backward-compatible progress properties: optional exact completion day, original creation date, last-modified date, notes, category and billing period. Edit open records, adjust geometry, split records, and keep correction history. Explicit amendments preserve earlier finalized snapshots.\n• Multi-month visibility and faded historical work, direct selection of confirmed progress entries.\n• Advanced PDF/CSV export by billing period, completion/creation/modification day or all dates; category and drawing selection, current saved-area clipping, combined drawing PDFs, presets and preserved record snapshots. Current visible task pins and ordinary markups can be included as unfiltered references.\n• Account/project-scoped JSON backup and non-overwriting restore into empty ledgers.\nLimitations: wall candidates are conservative orthogonal raster geometry rather than semantic or vector recognition; suggestions require review. Archived snapshots preserve records rather than exact previously exported PDF bytes. Combined PDF limited to 40 exact revisions; original raster must be available and verified. Native compilation, on-device geometry and reporting validation pending. Regression suite extended.\nDevice feedback refinement: adaptive local contrast and polarity normalization, filled-band and paired-edge geometry, registered PDF rendering when available, stricter junction splitting, connected room enclosure checks, independent Room/Lasso previews, and reduced endpoint clutter. Geometry still requires confirmation and can miss nonorthogonal/ambiguous walls. Added synthetic appearance, neighboring-room, opening and filled-band regression cases.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.90-b100112/AstraIOS-unsigned.ipa",
-      "size": 6788130,
-      "sha256": "7db4746f96a51073dd6f58d793f7f7b308b809f4973c7ab482455301c5a47f90",
+      "version": "0.0.91",
+      "versionDate": "2026-12-15T23:04:55Z",
+      "versionDescription": "Added:\n• Teach Astra: independent, revision-bound wall assemblies, structural walls, room polygons, door/opening lines, exclusion polygons and other elements. Tap vertices or drag a box; adjust handles with the loupe. Save, edit, delete and inspect local examples independently of billing.\n• Wall, Room and Lasso use explicitly taught geometry by default. A taught room may include a doorway when its perimeter is drawn across it. Existing raster recognition is optional, experimental and filtered by negative examples. No neural network training or Core ML inference in this iteration.\n• Private account/project teaching library, additive backup import, and per-revision portable training JSON with canonical JPEG and normalized labels. No automatic upload, no Fieldwire changes. Optional analysis is on demand and skips Low Power Mode or serious thermal state at start.\n• Existing reporting, task and navigation features retained. Teacher tests configured for Codemagic. Native build and device verification pending.",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b100113/AstraIOS-unsigned.ipa",
+      "size": 6920561,
+      "sha256": "22c11f4f4b97c9f323b31a15c5550c020c38a9032905908ca364d7c12a27567f",
       "minOSVersion": "17.0",
       "versions": [
+        {
+          "version": "0.0.91",
+          "buildVersion": "100113",
+          "date": "2026-12-15T23:04:55Z",
+          "localizedDescription": "Added:\n• Teach Astra: independent, revision-bound wall assemblies, structural walls, room polygons, door/opening lines, exclusion polygons and other elements. Tap vertices or drag a box; adjust handles with the loupe. Save, edit, delete and inspect local examples independently of billing.\n• Wall, Room and Lasso use explicitly taught geometry by default. A taught room may include a doorway when its perimeter is drawn across it. Existing raster recognition is optional, experimental and filtered by negative examples. No neural network training or Core ML inference in this iteration.\n• Private account/project teaching library, additive backup import, and per-revision portable training JSON with canonical JPEG and normalized labels. No automatic upload, no Fieldwire changes. Optional analysis is on demand and skips Low Power Mode or serious thermal state at start.\n• Existing reporting, task and navigation features retained. Teacher tests configured for Codemagic. Native build and device verification pending.",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b100113/AstraIOS-unsigned.ipa",
+          "size": 6920561,
+          "sha256": "22c11f4f4b97c9f323b31a15c5550c020c38a9032905908ca364d7c12a27567f",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "0.0.90",
           "buildVersion": "100112",
@@ -263,16 +273,6 @@
           "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.64-b100073/AstraIOS-unsigned.ipa",
           "size": 4887264,
           "sha256": "d38b8cdd0109b444f94af413ae38b6e7004275dafc2916ca0c3e3258011f0046",
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "0.0.63",
-          "buildVersion": "100071",
-          "date": "2026-12-05T19:00:30Z",
-          "localizedDescription": "Drawing UX feedback:\n• Stable catalogue layout: cached/fresh drawing and folder snapshots together; no flashing inline loading rows; status icon for details and retry. Task count line reserved.\n• Drawing viewer: direct previous/next drawing, search, open drawings and Find Task Pin. Drawing name switches sheets, pin count opens task list. Gear opens a compact segmented Tools / View / Source panel with a two-column action grid, view switches and rendering options. No oversized utility menu.\n• Pin clustering defaults OFF. Existing task conversation retained. Native build/device testing pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.63-b100071/AstraIOS-unsigned.ipa",
-          "size": 4709071,
-          "sha256": "2f606c227e713470bac44ffafbf872291755a68fb355f8cc9d8b98f360469ed0",
           "minOSVersion": "17.0"
         }
       ],

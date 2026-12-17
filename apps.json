@@ -18,21 +18,21 @@
       "tintColor": "#1463B4",
       "category": "utilities",
       "version": "0.0.91",
-      "versionDate": "2026-12-15T23:04:55Z",
+      "versionDate": "2026-12-17T15:39:26Z",
       "versionDescription": "Added:\n• Teach Astra: independent, revision-bound wall assemblies, structural walls, room polygons, door/opening lines, exclusion polygons and other elements. Tap vertices or drag a box; adjust handles with the loupe. Save, edit, delete and inspect local examples independently of billing.\n• Wall, Room and Lasso use explicitly taught geometry by default. A taught room may include a doorway when its perimeter is drawn across it. Existing raster recognition is optional, experimental and filtered by negative examples. No neural network training or Core ML inference in this iteration.\n• Private account/project teaching library, additive backup import, and per-revision portable training JSON with canonical JPEG and normalized labels. No automatic upload, no Fieldwire changes. Optional analysis is on demand and skips Low Power Mode or serious thermal state at start.\n• Existing reporting, task and navigation features retained. Teacher tests configured for Codemagic. Native build and device verification pending.",
-      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b100113/AstraIOS-unsigned.ipa",
+      "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b101003/AstraIOS-unsigned.ipa",
       "size": 6920561,
-      "sha256": "22c11f4f4b97c9f323b31a15c5550c020c38a9032905908ca364d7c12a27567f",
+      "sha256": "9a9fd2cfac8ce1249e7bd38e93a92cd00ce32c25b53b08f5eb069033207b66a7",
       "minOSVersion": "17.0",
       "versions": [
         {
           "version": "0.0.91",
-          "buildVersion": "100113",
-          "date": "2026-12-15T23:04:55Z",
+          "buildVersion": "101003",
+          "date": "2026-12-17T15:39:26Z",
           "localizedDescription": "Added:\n• Teach Astra: independent, revision-bound wall assemblies, structural walls, room polygons, door/opening lines, exclusion polygons and other elements. Tap vertices or drag a box; adjust handles with the loupe. Save, edit, delete and inspect local examples independently of billing.\n• Wall, Room and Lasso use explicitly taught geometry by default. A taught room may include a doorway when its perimeter is drawn across it. Existing raster recognition is optional, experimental and filtered by negative examples. No neural network training or Core ML inference in this iteration.\n• Private account/project teaching library, additive backup import, and per-revision portable training JSON with canonical JPEG and normalized labels. No automatic upload, no Fieldwire changes. Optional analysis is on demand and skips Low Power Mode or serious thermal state at start.\n• Existing reporting, task and navigation features retained. Teacher tests configured for Codemagic. Native build and device verification pending.",
-          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b100113/AstraIOS-unsigned.ipa",
+          "downloadURL": "https://github.com/PaoloGiuliano/astra-ios-feed/releases/download/v0.0.91-b101003/AstraIOS-unsigned.ipa",
           "size": 6920561,
-          "sha256": "22c11f4f4b97c9f323b31a15c5550c020c38a9032905908ca364d7c12a27567f",
+          "sha256": "9a9fd2cfac8ce1249e7bd38e93a92cd00ce32c25b53b08f5eb069033207b66a7",
           "minOSVersion": "17.0"
         },
         {
